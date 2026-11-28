@@ -133,6 +133,9 @@ content:
           - name: url
             label: Platform Url
             type: string
+          - name: header
+            label: Show in header
+            type: boolean
 actions:
   - name: deploy-site
     label: Deploy site

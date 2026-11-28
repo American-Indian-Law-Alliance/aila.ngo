@@ -3,12 +3,16 @@ address: |-
   American Indian Law Alliance
   P.O. Box 336
   DeWitt, New York 13214-9211 USA
+# `header: true` also shows the icon in the header nav; the footer shows them all.
 platforms:
   - name: instagram
+    header: true
     url: https://www.instagram.com/americanindianlawalliance
   - name: facebook
+    header: true
     url: https://www.facebook.com/americanindianlawalliance
   - name: bluesky
+    header: true
     url: https://bsky.app/profile/aila.social
   - name: linkedin
     url: https://www.linkedin.com/company/american-indian-law-alliance
@@ -16,6 +20,8 @@ platforms:
     url: https://x.com/ailanyc
   - name: youtube
     url: https://www.youtube.com/@aila-ngo
+  - name: mastodon
+    url: https://social.lol/@aila
 # AILA's other sites. With `platforms`, these are AILA's sameAs in the JSON-LD (schemas/Organization.njk).
 sites:
   - https://aila.social/
