@@ -102,10 +102,10 @@
 <link rel="describedby" type="application/ld+json" profile="https://schema.org/" href="/metadata.json" />
 {% endif %}
 
-{% if organization.platforms.mastodon %}
-  <!-- Mastodon verified site -->
-  <link rel="me" href="{{ organization.platforms.mastodon }}" />
-{% endif %}
+<!-- AILA's profiles and sites (_data/organization.yaml), the same list as the JSON-LD sameAs -->
+{% for u in organization.sites %}<link rel="me" href="{{ u }}" />
+{% endfor %}{% for p in organization.platforms %}<link rel="me" href="{{ p.url }}" />
+{% endfor %}
 
 {% if meta.author.fediverse %}
   <!-- fediverse creator tag -->
