@@ -15,7 +15,7 @@ permissions:
 jobs:
   deploy:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 35
     env:
       XMIT_PRIMARY_SITE: aila.ngo
       XMIT_PARALLEL_SITE: aila.ong
@@ -70,7 +70,8 @@ jobs:
             deployed=false
             echo "Deploying dist to $site on xmit team 389"
             for attempt in 1 2 3; do
-              if ./node_modules/.bin/xmit "$site@389" dist; then
+              # xmit has no upload timeout; a stalled chunk otherwise hangs until the job is killed
+              if timeout --kill-after=10s 4m ./node_modules/.bin/xmit "$site@389" dist; then
                 echo "$site deploy succeeded on attempt $attempt"
                 deployed=true
                 break
