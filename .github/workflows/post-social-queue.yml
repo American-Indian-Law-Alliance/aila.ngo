@@ -1,0 +1,63 @@
+name: Post Scheduled Social Updates
+
+on:
+  schedule:
+    # 10:10 a.m. EST is 15:10 UTC. Scheduled runs can start late; the second run is a backstop.
+    - cron: "10 15 * * *"
+    - cron: "45 15 * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Print what would post without posting"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: social-queue
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v5
+        with:
+          fetch-depth: 1
+
+      - name: Set up Node
+        uses: actions/setup-node@v5
+        with:
+          node-version-file: ".nvmrc"
+
+      - name: Post due entries
+        env:
+          SOCIAL_DRY_RUN: ${{ inputs.dry_run == true && 'true' || 'false' }}
+          ATP_IDENTIFIER: aila.social
+          ATP_APP_PASSWORD: ${{ secrets.BSKY_SOCIAL_POSTING }}
+          MASTODON_INSTANCE: https://social.lol
+          MASTODON_TOKEN: ${{ secrets.AILA_SOCIAL_LOL_POSTING_ACCESS_TOKEN }}
+        run: node scripts/post-social-queue.mjs
+
+      - name: Commit posted state if changed
+        if: always()
+        run: |
+          set -euo pipefail
+          if [ -z "$(git status --porcelain -- social/posted.json)" ]; then
+            echo "Nothing new posted."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          cp social/posted.json "$RUNNER_TEMP/posted.json"
+          git checkout -- social/posted.json 2>/dev/null || rm -f social/posted.json
+          git pull --rebase origin main
+          cp "$RUNNER_TEMP/posted.json" social/posted.json
+          git add social/posted.json
+          git commit -m "chore: record scheduled social posts"
+          git push
