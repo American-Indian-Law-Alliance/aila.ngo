@@ -52,7 +52,7 @@ export const tagPages = collection => {
 /** All Categories from all posts as a collection */
 
 export const categoriesList = collection => {
-  const categories = Object.entries(collection.getAll()[0].data.pagesCMS.categories).map(category => {
+  const categories = Object.entries(collection.getFilteredByGlob('./src/posts/**/*.md')[0].data.pagesCMS.categories).map(category => {
     return {
       title: category[1].title,
       slug: category[1].slug
@@ -64,7 +64,7 @@ export const categoriesList = collection => {
 
 export const categoriesPages = collection => {
   let paginationSize = 15;
-  const categoriesPages = collection.getAll().filter((item) => item.data.categories)
+  const categoriesPages = collection.getFilteredByGlob('./src/posts/**/*.md').filter((item) => item.data.categories)
 
   // Thanks @zachleat - https://github.com/11ty/eleventy/issues/332#issuecomment-445236776
   let categoryMap = [];

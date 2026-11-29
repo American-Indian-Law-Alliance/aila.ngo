@@ -30,5 +30,5 @@ jobs:
           for v in VERCEL_TOKEN VERCEL_ORG_ID VERCEL_PROJECT_ID; do
             [ -n "${!v}" ] || { echo "::error::$v is empty; check the repository secrets"; exit 1; }
           done
-          url=$(npx --yes vercel@latest deploy --prod --yes --token="$VERCEL_TOKEN")
+          url=$(npx --yes vercel@latest deploy --prod --yes --build-env URL=https://aila.ngo --token="$VERCEL_TOKEN")
           echo "Deployed $url" >> "$GITHUB_STEP_SUMMARY"
