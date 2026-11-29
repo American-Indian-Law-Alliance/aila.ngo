@@ -43,7 +43,6 @@
     "@11ty/font-awesome": "1.0.1",
     "@11ty/is-land": "5.3.0",
     "@awesome.me/buildawesome": "4.0.0-alpha.11",
-    "@zachleat/pagefind-search": "^1.0.3",
     "sirv-cli": "3.0.1",
     "tailwindcss": "^3.4.17"
   },

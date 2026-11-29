@@ -13,6 +13,11 @@
     </title>
 
     {% include "head/head.njk" %}
+    <link href="/pagefind/pagefind-component-ui.css" rel="stylesheet">
+    <script src="/pagefind/pagefind-component-ui.js" type="module"></script>
+    {% css "local" %}
+      {% include "css/pagefind-config.css" %}
+    {% endcss %}
   </head>
 
   <body class="{{ layout }}">
@@ -26,6 +31,18 @@
     <main id="main" class="flow">{{ content | safe }}</main>
 
     {% include "partials/footer.njk" %}
+
+    {# Site-wide search dialog; the nav's <pagefind-modal-trigger> opens it and binds Ctrl+K / Command+K. #}
+    <pagefind-modal reset-on-close></pagefind-modal>
+    <script type="module">
+      // Pagefind binds only the platform key (Command on Mac, Control elsewhere); accept both everywhere.
+      document.addEventListener('keydown', (e) => {
+        if (e.defaultPrevented || !(e.ctrlKey || e.metaKey) || e.key.toLowerCase() !== 'k') return;
+        if (e.target.closest?.('input, textarea, [contenteditable]')) return;
+        e.preventDefault();
+        document.querySelector('pagefind-modal')?.open();
+      });
+    </script>
 
     {# Icon sprite. Must sit inside <body> — it renders <svg><symbol> markup,
        which is invalid between </body> and </html> where it used to live. #}

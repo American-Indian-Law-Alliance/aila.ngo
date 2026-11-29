@@ -53,6 +53,11 @@
         {% endif %}{% endfor %}
       </ul>
       </li>
+      {% elseif item.url == "/search/" %}
+        <li>
+          <pagefind-modal-trigger compact placeholder="{{ item.text }}"></pagefind-modal-trigger>
+          <noscript><a class="no-indicator button" href="{{ item.url }}">{{ item.text }}</a></noscript>
+        </li>
       {%else %}
         <li>
           <a

@@ -1,13 +1,15 @@
-#aila-search {
-  --pagefind-ui-scale: 1;
-  --pagefind-ui-primary: var(--color-text);
-  --pagefind-ui-text: var(--color-text);
-  --pagefind-ui-background: var(--color-bg);
-  --pagefind-ui-border: var(--color-secondary);
-  --pagefind-ui-tag: var(--color-text);
-  --pagefind-ui-border-width: 0.2em;
-  --pagefind-ui-border-radius: 2em;
-  --pagefind-ui-image-border-radius: 2em;
-  --pagefind-ui-image-box-ratio: 3 / 2;
-  --pagefind-ui-font: var(--font-base);
+/* Pagefind Component UI in the site's tokens. Unlayered and html:root so it beats Pagefind's :root defaults;
+   the --color-* tokens already switch with the light/dark theme. */
+html:root {
+  --pf-text: var(--color-text);
+  --pf-text-secondary: var(--color-text-accent);
+  --pf-text-muted: var(--color-text-accent);
+  --pf-background: var(--color-bg);
+  --pf-border: var(--color-bg-accent-2);
+  --pf-border-focus: var(--color-secondary);
+  --pf-hover: var(--color-bg-accent);
+  --pf-skeleton: var(--color-bg-accent);
+  --pf-skeleton-shine: var(--color-bg-accent-2);
+  --pf-mark: var(--color-text);
+  --pf-font: var(--font-base);
 }

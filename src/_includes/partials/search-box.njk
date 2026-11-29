@@ -1,43 +1,25 @@
-{# Load PageFind library and base styles #}
-<link rel="stylesheet" href="/pagefind/pagefind-ui.css" fetchpriority="high">
-<script type="module" src="/assets/scripts/components/pagefind-search.js" fetchpriority="high"></script>
-{% css "local" %}
-  {% include "css/pagefind-config.css" %}
-{% endcss %}
+{# Inline search for /search/ and the 404 page. Its own instance, so it doesn't share state with the site-wide modal. #}
+<div id="aila-search" class="flow">
+  <pagefind-input instance="page" autofocus></pagefind-input>
+  <pagefind-summary instance="page"></pagefind-summary>
+  <pagefind-results instance="page"></pagefind-results>
+</div>
+<noscript>
+  <form action="https://duckduckgo.com/" method="get">
+    <label>Search for: <input type="search" name="q"></label>
+    <input type="hidden" name="sites" value="{{ meta.domain }}">
+    <button type="submit">Search</button>
+  </form>
+</noscript>
 
 <script type="module">
-await customElements.whenDefined('is-land');
-await document.querySelector('#aila-search').closest('is-land').wait();
-await customElements.whenDefined('pagefind-search');
-let el = document.querySelector("#aila-search");
-await el.pagefind({
-	showImages: false,
-	debounceTimeoutMs: 100,
-	processTerm: function (term) {
-          history.replaceState({}, "", `?q=${encodeURIComponent(term)}`);
-          return term;
-    },
-});
-// Thanks @nhoizey!
-const params = new URLSearchParams(window.location.search);
-      if (params.has('q')) {
-        el.pagefindUI.triggerSearch(params.get('q'));
-      }
-
-// Use `el.pagefindUI` to access the PagefindUI instance
+  // Keep ?q= links working: /search/?q=treaty
+  const q = new URLSearchParams(location.search).get('q');
+  await customElements.whenDefined('pagefind-input');
+  const input = document.querySelector('#aila-search pagefind-input input');
+  if (q && input) {
+    input.value = q;
+    input.dispatchEvent(new Event('input', { bubbles: true }));
+  }
+  input?.addEventListener('input', () => history.replaceState({}, '', input.value ? `?q=${encodeURIComponent(input.value)}` : location.pathname));
 </script>
-
-	<is-land on:visible on:save-data="false">
-		<pagefind-search manual id="aila-search">
-			<!-- Fallback to DuckDuckGo search -->
-				<form action="https://google.com/" method="get" style="min-height: 3.2em;"><!-- min-height to reduce CLS -->
-					<label>
-						Search for:
-						<input type="search" name="q" autocomplete="off" autofocus>
-						<!-- Put your searchable domain here -->
-					<input type="hidden" name="sites" value={{ meta.domain }}>
-					</label>
-					<button type="submit">Search</button>
-				</form>
-		</pagefind-search>
-	</is-land>
