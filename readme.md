@@ -1,4 +1,5 @@
 [![Deploy Eleventy to XMIT](https://github.com/American-Indian-Law-Alliance/aila.ngo/actions/workflows/xmit-deploy.yml/badge.svg)](https://github.com/American-Indian-Law-Alliance/aila.ngo/actions/workflows/xmit-deploy.yml)
+[![Deploy to Vercel](https://github.com/American-Indian-Law-Alliance/aila.ngo/actions/workflows/vercel-deploy.yml/badge.svg)](https://github.com/American-Indian-Law-Alliance/aila.ngo/actions/workflows/vercel-deploy.yml)
 # AILA.NGO
 built with 11ty
 deploys to [🛰️ xmit.co](https://xmit.co)
