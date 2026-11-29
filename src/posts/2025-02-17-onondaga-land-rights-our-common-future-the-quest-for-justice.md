@@ -33,6 +33,6 @@ The program is organized by the American Indian Law Alliance, the Indigenous Val
 
 For more information contact American Indian Law Alliance [aila@aila.ngo](mailto:aila@aila.ngo)
 
-[www.aila.ngo](http://aila.ngo) 
+[www.aila.ngo](/) 
 
 [Download the flyer as a PDF](/assets/documents/2025-OLRCF.pdf)

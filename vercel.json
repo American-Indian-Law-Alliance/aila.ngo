@@ -92,6 +92,55 @@
         {
           "key": "content-type",
           "value": "application/ld+json"
+        },
+        {
+          "key": "x-robots-tag",
+          "value": "noindex"
+        }
+      ]
+    },
+    {
+      "source": "/(feed\\.xml|feed\\.json|twtxt\\.txt|humans\\.txt|humans\\.json|carbon\\.txt)",
+      "headers": [
+        {
+          "key": "x-robots-tag",
+          "value": "noindex"
+        }
+      ]
+    },
+    {
+      "source": "/assets/documents/DOD.pdf",
+      "headers": [
+        {
+          "key": "link",
+          "value": "<https://www.aila.ngo/assets/documents/DOD5.pdf>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/assets/documents/U.S.-Report-to-the-UN-UPR1.pdf",
+      "headers": [
+        {
+          "key": "link",
+          "value": "<https://www.aila.ngo/assets/documents/U.S.-Report-to-the-UN-UPR.pdf>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/assets/documents/North-American-GIPC-Statement-2019.pdf",
+      "headers": [
+        {
+          "key": "link",
+          "value": "<https://www.aila.ngo/assets/documents/North-American-GIPC-Statement-2019.docx.pdf>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/assets/documents/EMRIP_Intervention_Final.pdf",
+      "headers": [
+        {
+          "key": "link",
+          "value": "<https://www.aila.ngo/assets/documents/EMRIP-Intervention-Final.pdf>; rel=\"canonical\""
         }
       ]
     },
@@ -174,7 +223,332 @@
     },
     {
       "source": "/wp-content/uploads/2010/09/DOD5.pdf",
-      "destination": "/assets/documents/Doctrine-of-Discovery-Booklet-rev3.1.pdf",
+      "destination": "/assets/documents/DOD5.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/iroquois-nationals{/}?",
+      "destination": "/iroquois-nationals-passport-visa-dispute/",
+      "permanent": true
+    },
+    {
+      "source": "/aila-calls-nyc-divest{/}?",
+      "destination": "/aila-calls-on-nyc-to-divest/",
+      "permanent": true
+    },
+    {
+      "source": "/national-publication-the-atlantic-details-the-landing-of-the-two-row-wampum-renewal-campaign-in-nyc{/}?",
+      "destination": "/national-publication-the-atlantic/",
+      "permanent": true
+    },
+    {
+      "source": "/calling-cuomo-save-eagles-halt-pipeline{/}?",
+      "destination": "/calling-on-cuomo-to-save-eagles-and-halt-pipeline/",
+      "permanent": true
+    },
+    {
+      "source": "/fight-indigenous-peoples-day{/}?",
+      "destination": "/the-fight-for-indigenous-peoples-day/",
+      "permanent": true
+    },
+    {
+      "source": "/meeting-united-nations-secretary-general-ban-ki-moon{/}?",
+      "destination": "/meeting-with-un-secretary-general/",
+      "permanent": true
+    },
+    {
+      "source": "/nyc-wells-fargo-dapl{/}?",
+      "destination": "/nyc-wells-fargo-and-the-dapl/",
+      "permanent": true
+    },
+    {
+      "source": "/peoples-state-union{/}?",
+      "destination": "/the-peoples-state-of-the-union/",
+      "permanent": true
+    },
+    {
+      "source": "/coverage-peoples-state-union{/}?",
+      "destination": "/coverage-from-the-peoples-state-of-the-union/",
+      "permanent": true
+    },
+    {
+      "source": "/buy-tickets-haudenosaunee-influence-womens-rights-movement-now-april-18-2018{/}?",
+      "destination": "/buy-tickets-haudenosaunee-influence-on-early-feminism/",
+      "permanent": true
+    },
+    {
+      "source": "/op-ed-dreamers-must-protected-indigenous-peoples-not{/}?",
+      "destination": "/op-ed-dreamers-must-be-protected-as-indigenous-peoples-were-not/",
+      "permanent": true
+    },
+    {
+      "source": "/urgent-action-request-to-unhchr-regional-office-for-central-america{/}?",
+      "destination": "/urgent-action-request-to-unohchr-regional-office-for-central-america/",
+      "permanent": true
+    },
+    {
+      "source": "/global-indigenous-peoples-outcome-document{/}?",
+      "destination": "/global-indigenous-peoples-outcome-document-2022/",
+      "permanent": true
+    },
+    {
+      "source": "/craft-fair-invitation{/}?",
+      "destination": "/2023-craft-fair-invitation/",
+      "permanent": true
+    },
+    {
+      "source": "/unpfii-side-event-christian-domination-the-genocide-of-turtle-island{/}?",
+      "destination": "/unpfii-side-event-christian-domination-and-the-genocide-of-turtle-island/",
+      "permanent": true
+    },
+    {
+      "source": "/continuing-christian-domination-a-response-to-the-vaticans-repudiation-of-the-doctrine-of-discover{/}?",
+      "destination": "/continuing-christian-domination-a-response-to-the-vaticans-repudiation-of-the-doctrine-of-discovery/",
+      "permanent": true
+    },
+    {
+      "source": "/global-indigenous-peoples-caucus-statement-for-unpfii22{/}?",
+      "destination": "/outcome-from-the-global-indigenous-peoples-caucus-statement-for-unpfii22-2023/",
+      "permanent": true
+    },
+    {
+      "source": "/restore-our-sacred-lake-5k-run-walk-saturday-september-16-2023{/}?",
+      "destination": "/restore-our-sacred-lake-5k-run-walk/",
+      "permanent": true
+    },
+    {
+      "source": "/honoring-tupac-enrique-acosta-event{/}?",
+      "destination": "/honoring-tupac-enrique-acosta/",
+      "permanent": true
+    },
+    {
+      "source": "/celebrating-historic-onondaga-land-return-event-fundraiser-for-land-care{/}?",
+      "destination": "/celebrating-historic-onondaga-land-return-event-and-fundraiser-for-land-care/",
+      "permanent": true
+    },
+    {
+      "source": "/return-land-on-onondaga-lake-to-the-onondaga-nation-your-letters{/}?",
+      "destination": "/return-land-on-onondaga-lake-to-the-onondaga-nation/",
+      "permanent": true
+    },
+    {
+      "source": "/onondaga-land-rights-our-common-future-the-quest-for-justice{/}?",
+      "destination": "/onondaga-land-rights-and-our-common-future/",
+      "permanent": true
+    },
+    {
+      "source": "/side-event-the-creators-game-peace-friendship-diplomacy{/}?",
+      "destination": "/side-event-the-creators-game-peace-friendship-and-diplomacy/",
+      "permanent": true
+    },
+    {
+      "source": "/aila-pride-2025{/}?",
+      "destination": "/join-us-this-saturday-july-12-for-pride-day-at-skanonh-great-law-of-peace-center/",
+      "permanent": true
+    },
+    {
+      "source": "/harvest-arts-crafts-market{/}?",
+      "destination": "/harvest-arts-and-crafts-market/",
+      "permanent": true
+    },
+    {
+      "source": "/giwc-statement-25th-unpfii{/}?",
+      "destination": "/announcing-the-2026-global-indigenous-womens-caucus-giwc-statement/",
+      "permanent": true
+    },
+    {
+      "source": "/gipc-statement-25th-unpfii{/}?",
+      "destination": "/announcing-the-2026-global-indigenous-peoples-caucus-gipc-statement/",
+      "permanent": true
+    },
+    {
+      "source": "/declaration-international-summit-doctrine-discovery-consequences-indigenous-peoples{/}?",
+      "destination": "/declaration-of-the-international-summit-on-the-doctrine-of-discovery-and-its-consequences-for-indigenous-peoples/",
+      "permanent": true
+    },
+    {
+      "source": "/annoucing-2026-haudenosaunee-wooden-stick-festival{/}?",
+      "destination": "/annoucing-the-11th-annual-haudenosaunee-wooden-stick-festival/",
+      "permanent": true
+    },
+    {
+      "source": "/pride-day-2026{/}?",
+      "destination": "/pride-day-at-skanonh-great-law-of-peace-center/",
+      "permanent": true
+    },
+    {
+      "source": "/aila-harvest-2026{/}?",
+      "destination": "/come-gather-for-the-aila-harvest-art-and-craft-market/",
+      "permanent": true
+    },
+    {
+      "source": "/skanonh-community-gathering{/}?",
+      "destination": "/a-community-gathering-for-indigenous-families-at-skanonh/",
+      "permanent": true
+    },
+    {
+      "source": "/winter-wellness{/}?",
+      "destination": "/traditional-ways-of-wellness-haudenosaunee-teachings-for-winter-health-and-well-being/",
+      "permanent": true
+    },
+    {
+      "source": "/listen-to-healing-the-sacred-podcast{/}?",
+      "destination": "/listen-to-healing-the-sacred-our-new-podcast-on-onondaga-lake/",
+      "permanent": true
+    },
+    {
+      "source": "/addressing-the-mmir/mmiwg-crisis{/}?",
+      "destination": "/addressing-the-mmir-mmiwg-crisis/",
+      "permanent": true
+    },
+    {
+      "source": "/iroquois-nationals-passport/visa-dispute{/}?",
+      "destination": "/iroquois-nationals-passport-visa-dispute/",
+      "permanent": true
+    },
+    {
+      "source": "/unpfii-event-land-is-languagelanguage-is-life-/-yolsentlalistli{/}?",
+      "destination": "/unpfii-event-land-is-languagelanguage-is-life-yolsentlalistli/",
+      "permanent": true
+    },
+    {
+      "source": "/issues/doctrine-",
+      "destination": "/issues/doctrine-of-discovery/",
+      "permanent": true
+    },
+    {
+      "source": "/issues/doctrine-of-discovery/;",
+      "destination": "/issues/doctrine-of-discovery/",
+      "permanent": true
+    },
+    {
+      "source": "/issues/rights-mother-",
+      "destination": "/issues/rights-mother-earth/",
+      "permanent": true
+    },
+    {
+      "source": "/annoucing-the-11th-",
+      "destination": "/annoucing-the-11th-annual-haudenosaunee-wooden-stick-festival/",
+      "permanent": true
+    },
+    {
+      "source": "/annoucing-the-11th-annual-",
+      "destination": "/annoucing-the-11th-annual-haudenosaunee-wooden-stick-festival/",
+      "permanent": true
+    },
+    {
+      "source": "/wondrous-fascinating-",
+      "destination": "/wondrous-fascinating-and-tasty-cicadas/",
+      "permanent": true
+    },
+    {
+      "source": "/announcing-the-2026-global-indigenous-womens-",
+      "destination": "/announcing-the-2026-global-indigenous-womens-caucus-giwc/",
+      "permanent": true
+    },
+    {
+      "source": "/restore-our-sacred-lake-5k-run-walk-saturday-september-17-2022{/}?",
+      "destination": "/restore-our-sacred-lake-5k-run-walk/",
+      "permanent": true
+    },
+    {
+      "source": "/announcing-the-2025-global-indigenous-peoples-caucus-gipc-agenda{/}?",
+      "destination": "/announcing-the-2025-global-indigenous-peoples-caucus-gipc/",
+      "permanent": true
+    },
+    {
+      "source": "/category/united-nations/gipc{/}?",
+      "destination": "/category/gipc/",
+      "permanent": true
+    },
+    {
+      "source": "/category/united-nations/giwc{/}?",
+      "destination": "/category/giwc/",
+      "permanent": true
+    },
+    {
+      "source": "/category/united-nations/craft-fair{/}?",
+      "destination": "/category/craft-fair/",
+      "permanent": true
+    },
+    {
+      "source": "/2024-craft-fair/attachment/3{/}?",
+      "destination": "/2024-craft-fair/",
+      "permanent": true
+    },
+    {
+      "source": "/unpfii-side-event-extractive-industries-environmental-violence-and-trafficking-of-indigenous-women-and-girls/screenshot-2024-04-13-at-9-51-53-am{/}?",
+      "destination": "/unpfii-side-event-extractive-industries-environmental-violence-and-trafficking-of-indigenous-women-and-girls/",
+      "permanent": true
+    },
+    {
+      "source": "/ny-state-is-hiring/campaign_flyer_2024{/}?",
+      "destination": "/ny-state-is-hiring/",
+      "permanent": true
+    },
+    {
+      "source": "/trumps-dangerous-rhetoric-of-dehumanization/border-razor-wire-1080x675{/}?",
+      "destination": "/trumps-dangerous-rhetoric-of-dehumanization/",
+      "permanent": true
+    },
+    {
+      "source": "/2024-unpfii-relevant-documents/bernd-klutsch-ne2hv5auxfo-unsplash{/}?",
+      "destination": "/2024-unpfii-relevant-documents/",
+      "permanent": true
+    },
+    {
+      "source": "/honoring-tupac-enrique-acosta-event/tupac-enrique-acosta-event{/}?",
+      "destination": "/honoring-tupac-enrique-acosta/",
+      "permanent": true
+    },
+    {
+      "source": "/meeting-united-nations-secretary-general-ban-ki-moon/un-hero-image-chevron{/}?",
+      "destination": "/meeting-with-un-secretary-general/",
+      "permanent": true
+    },
+    {
+      "source": "/patagonia-window-02-min-2{/}?",
+      "destination": "/patagonia-storefront-in-support-of-onondaga-lake/",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2010/09/2010.09.20_tonya-frichner-stmt-re-us-report-for-upr1.pdf",
+      "destination": "/assets/documents/2010.09.20_Tonya-Frichner-Stmt-Re-US-Report-for-UPR1.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2010/09/Holy-",
+      "destination": "/assets/documents/Holy-See.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2010/09/HolySee.pdf",
+      "destination": "/assets/documents/Holy-See.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2026/03/2026-GIWC-Poster-PR.pdf",
+      "destination": "/assets/documents/2026/03/2026-GIWC-Poster-PT.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2026/03/2026-GIWC-Poster-PR.pdf",
+      "destination": "/assets/documents/2026/03/2026-GIWC-Poster-PT.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/files/AILA-Brochure-Web-rev1.pdf",
+      "destination": "/assets/documents/AILA-Brochure-Web-rev1.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2020/02/GIWC-2020-Poster.pdf",
+      "destination": "/assets/images/content/GIWC-2020-Poster.webp",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/GIWC-2020-Poster.pdf",
+      "destination": "/assets/images/content/GIWC-2020-Poster.webp",
       "permanent": true
     },
     {
@@ -1355,6 +1729,36 @@
     {
       "source": "/assets/documents/USUN-PRESS-RELEASE.pdf",
       "destination": "/assets/documents/USUN-PRESS-RELEASE1.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2026/03/:file",
+      "destination": "/assets/documents/2026/03/:file",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/:y(\\d{4})/:m(\\d{2})/:file",
+      "destination": "/assets/documents/:file",
+      "permanent": true
+    },
+    {
+      "source": "/page/:n(\\d+){/}?",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/author/:path*",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/tag/:tag/feed{/}?",
+      "destination": "/feed.xml",
+      "permanent": true
+    },
+    {
+      "source": "/:slug/:kind(amp|embed|feed){/}?",
+      "destination": "/:slug/",
       "permanent": true
     }
   ]

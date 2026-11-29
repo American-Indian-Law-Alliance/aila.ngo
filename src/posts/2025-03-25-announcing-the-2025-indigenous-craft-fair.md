@@ -13,7 +13,7 @@ tags:
 coverImage: "/assets/images/content/3.webp"
 ---
 
-## [English](#en) |  [Español](#es) | [Français](#fr) | [Russian](http://aila.ngo/announcing-the-2025-indigenous-craft-fair/#ru) .
+## [English](#en) |  [Español](#es) | [Français](#fr) | [Russian](/announcing-the-2025-indigenous-craft-fair/#ru) .
 
 ## English
 

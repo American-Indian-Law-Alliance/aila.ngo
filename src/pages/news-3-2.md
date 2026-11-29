@@ -23,7 +23,7 @@ Iroquois Nationals, “Media Release 7.11.2010,” July 11, 2010, [https://web.a
 
 July 12
 
-2010 World Lacrosse Championships, “Immigration Cowboys refuse entry to Iroquois nations…,” FIL 2010 World Lacrosse, July 12, 2010, [http://aila.ngo/](http://aila.ngo/) .
+2010 World Lacrosse Championships, “Immigration Cowboys refuse entry to Iroquois nations…,” FIL 2010 World Lacrosse, July 12, 2010, [/](/) .
 
 Barry Paddock, “Iroquois lacrosse team banned from flying overseas: U.S. refuses to recognize tribe-issued passports,” New York Daily News (New York, NY, July 12, 2010), [https://web.archive.org/web/20100714160120/https://www.nydailynews.com/news/national/2010/07/12/2010-07-12\_iroquois\_lacrosse\_team\_banned\_from\_flying\_overseas\_us\_refuses\_to\_recognize\_tribe.html](https://web.archive.org/web/20100714160120/https://www.nydailynews.com/news/national/2010/07/12/2010-07-12_iroquois_lacrosse_team_banned_from_flying_overseas_us_refuses_to_recognize_tribe.html).
 

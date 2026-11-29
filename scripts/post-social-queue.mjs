@@ -18,7 +18,9 @@ for (const campaign of await readdir(ROOT, { withFileTypes: true })) {
 	if (!campaign.isDirectory()) continue;
 	const dir = path.join(ROOT, campaign.name);
 	for (const post of JSON.parse(await readFile(path.join(dir, "posts.json"), "utf8"))) {
-		queue.push({ ...post, key: `${campaign.name}/${post.id}`, imagePath: path.join(dir, post.image) });
+		// A post has either one `image` + `alt`, or up to four `images` ({ file, alt }) for a carousel.
+		const images = (post.images ?? [{ file: post.image, alt: post.alt }]).map((i) => ({ ...i, path: path.join(dir, i.file) }));
+		queue.push({ ...post, key: `${campaign.name}/${post.id}`, images });
 	}
 }
 
@@ -28,8 +30,8 @@ const due = queue.filter((p) => {
 	return late >= 0 && late < MAX_LATE_HOURS;
 });
 
-// Bluesky needs explicit facets for links and hashtags to be clickable.
-function facets(text) {
+// Bluesky needs explicit facets for links, hashtags, and mentions to be clickable.
+async function facets(text) {
 	const enc = new TextEncoder();
 	const byte = (i) => enc.encode(text.slice(0, i)).length;
 	const out = [];
@@ -38,6 +40,12 @@ function facets(text) {
 	}
 	for (const m of text.matchAll(/(?<=^|\s)#([A-Za-z]\w*)/g)) {
 		out.push({ index: { byteStart: byte(m.index), byteEnd: byte(m.index + m[0].length) }, features: [{ $type: "app.bsky.richtext.facet#tag", tag: m[1] }] });
+	}
+	for (const m of text.matchAll(/(?<=^|\s)@([a-z0-9-]+(?:\.[a-z0-9-]+)+)/gi)) {
+		const res = await fetch(`https://public.api.bsky.app/xrpc/com.atproto.identity.resolveHandle?handle=${m[1]}`);
+		if (!res.ok) { console.log(`::warning::Could not resolve @${m[1]}; posting it as plain text.`); continue; }
+		const { did } = await res.json();
+		out.push({ index: { byteStart: byte(m.index), byteEnd: byte(m.index + m[0].length) }, features: [{ $type: "app.bsky.richtext.facet#mention", did }] });
 	}
 	return out;
 }
@@ -59,41 +67,52 @@ async function postBluesky(p) {
 		const pds = s.didDoc?.service?.find((x) => x.id === "#atproto_pds")?.serviceEndpoint || "https://bsky.social";
 		bsky = { pds, did: s.did, auth: { Authorization: `Bearer ${s.accessJwt}` } };
 	}
-	const { blob } = await json(await fetch(`${bsky.pds}/xrpc/com.atproto.repo.uploadBlob`, {
-		method: "POST",
-		headers: { ...bsky.auth, "Content-Type": "image/jpeg" },
-		body: await readFile(p.imagePath)
-	}), "Bluesky upload");
-	const record = {
-		$type: "app.bsky.feed.post",
-		text: p.bluesky,
-		facets: facets(p.bluesky),
-		langs: ["en"],
-		createdAt: new Date().toISOString(),
-		embed: { $type: "app.bsky.embed.images", images: [{ image: blob, alt: p.alt, aspectRatio: { width: 1080, height: 1080 } }] }
-	};
-	const { uri } = await json(await fetch(`${bsky.pds}/xrpc/com.atproto.repo.createRecord`, {
+	const [width, height] = p.size ?? [1080, 1080];
+	const images = [];
+	for (const img of p.images) {
+		const { blob } = await json(await fetch(`${bsky.pds}/xrpc/com.atproto.repo.uploadBlob`, {
+			method: "POST",
+			headers: { ...bsky.auth, "Content-Type": "image/jpeg" },
+			body: await readFile(img.path)
+		}), "Bluesky upload");
+		images.push({ image: blob, alt: img.alt, aspectRatio: { width, height } });
+	}
+	const create = async (text, extra) => json(await fetch(`${bsky.pds}/xrpc/com.atproto.repo.createRecord`, {
 		method: "POST",
 		headers: { ...bsky.auth, "Content-Type": "application/json" },
-		body: JSON.stringify({ repo: bsky.did, collection: "app.bsky.feed.post", record })
+		body: JSON.stringify({ repo: bsky.did, collection: "app.bsky.feed.post", record: { $type: "app.bsky.feed.post", text, facets: await facets(text), langs: ["en"], createdAt: new Date().toISOString(), ...extra } })
 	}), "Bluesky post");
-	return `https://bsky.app/profile/${bsky.did}/post/${uri.split("/").pop()}`;
+	const root = await create(p.bluesky, { embed: { $type: "app.bsky.embed.images", images } });
+	if (p.blueskyReply) {
+		// A failed reply must not fail the post, or the next run would post the root again.
+		try {
+			const ref = { uri: root.uri, cid: root.cid };
+			await create(p.blueskyReply, { reply: { root: ref, parent: ref } });
+		} catch (error) {
+			console.log(`::warning::Reply to ${p.key} failed: ${error.message}`);
+		}
+	}
+	return `https://bsky.app/profile/${bsky.did}/post/${root.uri.split("/").pop()}`;
 }
 
 async function postMastodon(p) {
 	const auth = { Authorization: `Bearer ${MASTODON_TOKEN}` };
-	const form = new FormData();
-	form.append("file", new Blob([await readFile(p.imagePath)], { type: "image/jpeg" }), p.image);
-	form.append("description", p.alt);
-	let media = await json(await fetch(`${MASTODON_INSTANCE}/api/v2/media`, { method: "POST", headers: auth, body: form }), "Mastodon upload");
-	for (let i = 0; !media.url && i < 30; i++) {
-		await new Promise((r) => setTimeout(r, 2000));
-		media = await json(await fetch(`${MASTODON_INSTANCE}/api/v1/media/${media.id}`, { headers: auth }), "Mastodon media poll");
+	const mediaIds = [];
+	for (const img of p.images) {
+		const form = new FormData();
+		form.append("file", new Blob([await readFile(img.path)], { type: "image/jpeg" }), img.file);
+		form.append("description", img.alt);
+		let media = await json(await fetch(`${MASTODON_INSTANCE}/api/v2/media`, { method: "POST", headers: auth, body: form }), "Mastodon upload");
+		for (let i = 0; !media.url && i < 30; i++) {
+			await new Promise((r) => setTimeout(r, 2000));
+			media = await json(await fetch(`${MASTODON_INSTANCE}/api/v1/media/${media.id}`, { headers: auth }), "Mastodon media poll");
+		}
+		mediaIds.push(media.id);
 	}
 	const status = await json(await fetch(`${MASTODON_INSTANCE}/api/v1/statuses`, {
 		method: "POST",
 		headers: { ...auth, "Content-Type": "application/json", "Idempotency-Key": p.key },
-		body: JSON.stringify({ status: p.mastodon, media_ids: [media.id], visibility: "public", language: "en" })
+		body: JSON.stringify({ status: p.mastodon, media_ids: mediaIds, visibility: "public", language: "en" })
 	}), "Mastodon post");
 	return status.url;
 }
@@ -111,7 +130,7 @@ for (const p of due) {
 	for (const [net, post] of Object.entries(networks)) {
 		if (state[p.key][net]) continue;
 		if (DRY_RUN) {
-			console.log(`Would post ${p.key} to ${net}:\n${p[net]}\n`);
+			console.log(`Would post ${p.key} to ${net} with ${p.images.length} image(s):\n${p[net]}\n${net === "bluesky" && p.blueskyReply ? `Reply: ${p.blueskyReply}\n` : ""}`);
 			continue;
 		}
 		try {

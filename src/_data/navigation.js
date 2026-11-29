@@ -98,7 +98,7 @@ export default {
         },
         {
           text: "Request a Speaker",
-          url: "/request-a-speaker"
+          url: "/request-a-speaker/"
         },
         {
           text: "What else can you do?",

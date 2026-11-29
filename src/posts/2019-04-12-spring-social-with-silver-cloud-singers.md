@@ -28,6 +28,6 @@ Sponsors:
 
 - Safe Harbors Indigenous Collective
 - [LaMaMa Indigenous Initiative](https://lamama.org/programs/indigenous_initiative/)
-- [American Indian Law Alliance](http://aila.ngo)
+- [American Indian Law Alliance](/)
 
 [⤓ Download the Spring Social Flyer as a PDF](/assets/documents/springsocial2019-rev2.pdf)

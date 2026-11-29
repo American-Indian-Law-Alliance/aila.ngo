@@ -41,27 +41,27 @@ coverImage: "/assets/images/content/bernd-klutsch-nE2HV5AUXFo-unsplash-e17129734
 
 - Documento Colaborativo GIWC Español
 - GIWC English Collaborative Document
-- [Global Indigenous Women's Caucus 2024 Invitation](http://aila.ngo/global-indigenous-womens-caucus-2024/)
-- [Global Indigenous People’s Caucus 2024 Invitation](http://aila.ngo/global-indigenous-peoples-caucus-2024/)
+- [Global Indigenous Women's Caucus 2024 Invitation](/global-indigenous-womens-caucus-2024/)
+- [Global Indigenous People’s Caucus 2024 Invitation](/global-indigenous-peoples-caucus-2024/)
 - Российский совместный документ GIPC
 - Document Collaboratif Français du GIPC
 - Documento colaborativo Español del GIPC
 - GIPC English Collaborative Document
 - Preparatory Meeting of the Global Indigenous Youth Caucus
-- [UNPFII Craft Fair Invitation](http://aila.ngo/2024-craft-fair/)
-- [From Land Theft To Land Back: The OAS And The Onondaga Nation Land Rights Action Event](http://aila.ngo/from-land-theft-to-land-back/)
+- [UNPFII Craft Fair Invitation](/2024-craft-fair/)
+- [From Land Theft To Land Back: The OAS And The Onondaga Nation Land Rights Action Event](/from-land-theft-to-land-back/)
 - [Doctrine of Discovery Booklet (PDF)](/assets/documents/Doctrine-of-Discovery-Booklet-rev3.1.pdf)
 - [Prelminary Report on Doctrine of Discovery](/assets/documents/DOD5.pdf)
-- [The Restore Our Sacred Lake 5K and Haudenosaunee Wooden Stick Festival #laxweekend](http://aila.ngo/the-restore-our-sacred-lake-5k-and-haudenosaunee-wooden-stick-festival-weekend-september-14th-and-15th-at-onondaga-lake-park/)
-- [Honoring Tupac Enrique Acosta](http://aila.ngo/honoring-tupac-enrique-acosta-event/)
+- [The Restore Our Sacred Lake 5K and Haudenosaunee Wooden Stick Festival #laxweekend](/the-restore-our-sacred-lake-5k-and-haudenosaunee-wooden-stick-festival-weekend-september-14th-and-15th-at-onondaga-lake-park/)
+- [Honoring Tupac Enrique Acosta](/honoring-tupac-enrique-acosta-event/)
 - DOCIP at the 23rd session of the Permanent Forum on Indigenous Issues
 - [UN Handbook 2023-24](https://www.un.org/sexualviolenceinconflict/assets/documents/auto-draft/UN-Handbook-2023-24.pdf)
 - [The Haudenosaunee Thanksgiving address to the natural world](https://docs.google.com/document/d/1_YMXRTNUPh8w5QEe6dwhDSo6ZILWA5GlQxt-coSc5jo/edit?usp=sharing)
 - [UNPFII Recommendations Database](https://unpfii.desa.un.org/)
 - Yanapaq: where we the Indigenous peoples learn about our rights database
-- [2024 UNPFII Relevant Documents](http://aila.ngo/2024-unpfii-relevant-documents/)
+- [2024 UNPFII Relevant Documents](/2024-unpfii-relevant-documents/)
 - [DOCIP](https://www.docip.org/en/)
-- [Our Website](http://aila.ngo/)
+- [Our Website](/)
 - DOCIP Translation Request form
 
 ### Older Materials but still helpful
@@ -69,6 +69,6 @@ coverImage: "/assets/images/content/bernd-klutsch-nE2HV5AUXFo-unsplash-e17129734
 - [Leaflet6-The Permanent Forum on Indigenous Issues](/assets/documents/Leaflet6-The-Permanent-Forum-on-Indigenous-Issues.pdf)
 - [References\_UNPFII\_2017](/assets/documents/References_UNPFII_2017.pdf)
 - [References\_UNPFII\_2016\_EN](/assets/documents/References_UNPFII_2016_EN.pdf)
-- [Review the 2023 Statement](http://aila.ngo/global-indigenous-peoples-caucus-statement-for-unpfii22/)
-- [Review the 2022 statement](http://aila.ngo/global-indigenous-peoples-outcome-document/).
+- [Review the 2023 Statement](/global-indigenous-peoples-caucus-statement-for-unpfii22/)
+- [Review the 2022 statement](/global-indigenous-peoples-outcome-document/).
 - [Review the 2019 GIPC Statement](/assets/documents/North-American-GIPC-Statement-2019.docx.pdf)

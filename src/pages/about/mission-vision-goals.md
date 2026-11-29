@@ -10,7 +10,7 @@ coverImage: /assets/images/content/cropped-AILA-new-circle-logo2.webp
 
 **Our ultimate goal** is based on the principle of the seventh generation. By working with Indigenous Nations and communities globally, we seek to further the defense of Mother Earth and leave behind a healthy world for the next seven generations.
 
-[Download the American Indian Law Alliance Brochure.](/assets/files/AILA-Brochure-Web-rev1.pdf)
+[Download the American Indian Law Alliance Brochure.](/assets/documents/AILA-Brochure-Web-rev1.pdf)
 
 ## Summary
 

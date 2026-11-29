@@ -43,4 +43,4 @@ These logos, statues, and other symbols of hate not only hurt those meant to be 
 
 * * *
 
-Betty Lyons is the Executive Director of the [American Indian Law Alliance](http://aila.ngo).
+Betty Lyons is the Executive Director of the [American Indian Law Alliance](/).

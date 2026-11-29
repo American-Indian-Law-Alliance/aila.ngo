@@ -52,7 +52,7 @@ _Selected Conferences Ms. Frichner attended:_
  American Indian Law Alliance News articles about Tonya Gonnella Frichner
 
 - [NYTimes Obituary](https://archive.is/BxLA9)
-- [Interview with Tonya Gonnella Frichner](http://aila.ngo/interview-with-tonya-gonnella-frichner/)
-- [Inaugural event for the Two Row Wampum Renewal Campaign](http://aila.ngo/inaugural-event-for-the-two-row-wampum-renewal-campaign/)
+- [Interview with Tonya Gonnella Frichner](/interview-with-tonya-gonnella-frichner/)
+- [Inaugural event for the Two Row Wampum Renewal Campaign](/inaugural-event-for-the-two-row-wampum-renewal-campaign/)
 
 ![](/assets/images/content/maxine.webp) Maxine Nolan Gonnella (Onondaga Nation) 1929-2003, Emeritus, served the American Indian Law Alliance since its inception and was one of the mentors and leaders upon whom we depend for guidance.

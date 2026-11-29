@@ -17,5 +17,5 @@ This conference continues discussions between religious communities and Indigeno
 - [Learn more about Christian Domination and the "Failure of Truth and Reconciliation](https://indigenousvalues.org/christian-domination/).
 - [Buy Tickets](https://christiandomination.eventbrite.com)
 - Learn more about the [Doctrine of Discovery](https://doctrineofdiscovery.org).
-- The event is co-sponsored by the [American Indian Law Alliance](http://aila.ngo) and [Indigenous Values Initiative](https://indigenousvalues.org).
+- The event is co-sponsored by the [American Indian Law Alliance](/) and [Indigenous Values Initiative](https://indigenousvalues.org).
 - [Religion News Service Press Release](https://religionnews.com/2019/07/08/christian-domination-and-the-failure-of-truth-and-reconciliation/).

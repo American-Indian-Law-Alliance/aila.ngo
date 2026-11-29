@@ -23,6 +23,6 @@ Official side event of the UN Commission on the Status of Women (CSW) The panel 
 
 Speakers: Evie Reyes-Aguirre (Izkaloteka Mexica Aztec) Community Organizer and Advocate, Tonatierra, Betty Lyons (Onondaga Nation) Executive Director of the American Indian Law Alliance, Haydeé Giron Sánchez (Nahuat Nation) President of Techantit Cultural Center Los Angeles, California, Tupac Enrique Acosta (Izkaloteka) Founder and Coordinator of Tonatierra.
 
-Sponsors: [American Indian Law Alliance](http://aila.ngo); [Tonatierra](https://www.tonatierra.org/); [Indigenous Values Initiative](https://indigenousvalues.org); Southern Diaspora Research & Development Center; and [Flying Eagle Woman Fund](https://flyingeaglewomanfund.org/).
+Sponsors: [American Indian Law Alliance](/); [Tonatierra](https://www.tonatierra.org/); [Indigenous Values Initiative](https://indigenousvalues.org); Southern Diaspora Research & Development Center; and [Flying Eagle Woman Fund](https://flyingeaglewomanfund.org/).
 
 Questions? Email: aila@aila.ngo

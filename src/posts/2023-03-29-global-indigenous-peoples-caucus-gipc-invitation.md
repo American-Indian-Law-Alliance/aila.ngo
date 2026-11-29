@@ -68,7 +68,7 @@ We ask that in preparation for the Global Indigenous People’s Caucus that you 
     
     15. Adoption of the report of the Permanent Forum on its twenty-second session.
 
-- [Review the 2022 statement](http://aila.ngo/global-indigenous-peoples-outcome-document/).
+- [Review the 2022 statement](/global-indigenous-peoples-outcome-document/).
 
 Breakfast and lunch will be provided; no registration is necessary; as always, all Indigenous Peoples. As more logistical information becomes available, it will be shared here and on the GIPC listserv. If you have questions, please email aila@aila.ngo.
 
@@ -124,7 +124,7 @@ Les rogamos que, con vistas a prepararse para el Caucus Mundial de Pueblos Indí
     
     15. Aprobación del informe del Foro Permanente sobre su 22º período de sesiones.
 
-- [Revisar](http://aila.ngo/global-indigenous-peoples-outcome-document/) la declaración de 2022.
+- [Revisar](/global-indigenous-peoples-outcome-document/) la declaración de 2022.
 
 Se servirá desayuno y comida. No es necesario registrarse. Como siempre, todos los Pueblos Indígenas son bienvenidos. A medida que haya más información logística disponible, se publicará aquí y en el listserv de GIPC. Si tienen alguna pregunta, pónganse en contacto con aila@aila.ngo.
 
@@ -182,7 +182,7 @@ En préparation du Caucus Mondial des Peuples Autochtones, nous vous demandons d
     
     15. Adoption du rapport de l’Instance permanente sur sa vingt-deuxième session.
 
-- [Lire la déclaration 2022](http://aila.ngo/global-indigenous-peoples-outcome-document/).
+- [Lire la déclaration 2022](/global-indigenous-peoples-outcome-document/).
 
 Le petit-déjeuner et le déjeuner seront offerts ; aucune inscription n’est nécessaire ; comme toujours, tous les peuples autochtones sont les bienvenus. À mesure que des informations logistiques sont disponibles, elles seront communiquées ici et sur la liste de diffusion GIPC. Si vous avez des questions, veuillez contacter [aila@aila.ngo](mailto:aila@aila.ngo).
 

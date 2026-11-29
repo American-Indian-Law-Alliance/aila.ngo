@@ -41,7 +41,7 @@ _For more information or to schedule an interview, please contact:_
 
 _Kiersten Hathcock_ [_Kiersten@nilj.org_](mailto:Kiersten@nilj.org) _833-364-3630 (ext 201)_
 
-**_About AILA_****:** The American Indian Law Alliance (AILA), established in 1989, as an Indigenous, non-profit, non-partisan organization. AILA collaborates with Indigenous nations, communities, and organizations to advocate for sovereignty, human rights, and social justice, steadfastly championing the rights and needs of Indigenous peoples throughout Turtle island For more information, visit [http://aila.ngo/](http://aila.ngo/).
+**_About AILA_****:** The American Indian Law Alliance (AILA), established in 1989, as an Indigenous, non-profit, non-partisan organization. AILA collaborates with Indigenous nations, communities, and organizations to advocate for sovereignty, human rights, and social justice, steadfastly championing the rights and needs of Indigenous peoples throughout Turtle island For more information, visit [/](/).
 
 **_About NILJ:_** Founded in 2022, the National Institute for Law and Justice (NILJ) offers victims, their families, and loved ones the opportunity to present their missing persons and homicide cases—at no cost—for expert review, bridging financial gaps and ensuring professional investigations. The nonprofit organization is committed to unveiling the truth, serving justice, and providing closure to all affected parties. For more information, visit [https://nilj.org](https://nilj.org).
 

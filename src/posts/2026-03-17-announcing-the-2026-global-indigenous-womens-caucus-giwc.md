@@ -10,7 +10,7 @@ tags:
 coverImage: "/assets/images/content/2.webp"
 ---
 
-Download the Flyers [EN](/assets/documents/2026/03/2026-GIWC-Poster-EN.pdf) | [ES](/assets/documents/2026/03/2026-GIWC-Poster-ES.pdf) | [FR](/assets/documents/2026/03/2026-GIWC-Poster-FR.pdf) | [PT](/assets/documents/2026/03/2026-GIWC-Poster-PR.pdf) | [RU](/assets/documents/2026/03/2026-GIWC-Poster-RU.pdf)\
+Download the Flyers [EN](/assets/documents/2026/03/2026-GIWC-Poster-EN.pdf) | [ES](/assets/documents/2026/03/2026-GIWC-Poster-ES.pdf) | [FR](/assets/documents/2026/03/2026-GIWC-Poster-FR.pdf) | [PT](/assets/documents/2026/03/2026-GIWC-Poster-PT.pdf) | [RU](/assets/documents/2026/03/2026-GIWC-Poster-RU.pdf)\
 Download the Agenda [EN](/assets/documents/2026/03/GIWC-2026-EN.pdf) | [ES](/assets/documents/2026/03/GIWC-2026-ES.pdf)
 
 * * * * *

@@ -16,7 +16,7 @@ coverImage: "/assets/images/content/2.webp"
 
 ## 2024 GIWC Caucus Statement
 
-[Statement](http://aila.ngo/statement-from-the-global-indigenous-womens-caucus-giwc-2024/)
+[Statement](/statement-from-the-global-indigenous-womens-caucus-giwc-2024/)
 
 ## Invitation
 

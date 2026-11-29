@@ -154,7 +154,337 @@ permanent = true
 
 [[redirects]]
 from = "^/wp-content/uploads/2010/09/DOD5\\.pdf$"
-to = "/assets/documents/Doctrine-of-Discovery-Booklet-rev3.1.pdf"
+to = "/assets/documents/DOD5.pdf"
+permanent = true
+
+# Old WordPress post slugs; post URLs are now built from titles (src/posts/posts.json).
+[[redirects]]
+from = "^/iroquois-nationals/?$"
+to = "/iroquois-nationals-passport-visa-dispute/"
+permanent = true
+
+[[redirects]]
+from = "^/aila-calls-nyc-divest/?$"
+to = "/aila-calls-on-nyc-to-divest/"
+permanent = true
+
+[[redirects]]
+from = "^/national-publication-the-atlantic-details-the-landing-of-the-two-row-wampum-renewal-campaign-in-nyc/?$"
+to = "/national-publication-the-atlantic/"
+permanent = true
+
+[[redirects]]
+from = "^/calling-cuomo-save-eagles-halt-pipeline/?$"
+to = "/calling-on-cuomo-to-save-eagles-and-halt-pipeline/"
+permanent = true
+
+[[redirects]]
+from = "^/fight-indigenous-peoples-day/?$"
+to = "/the-fight-for-indigenous-peoples-day/"
+permanent = true
+
+[[redirects]]
+from = "^/meeting-united-nations-secretary-general-ban-ki-moon/?$"
+to = "/meeting-with-un-secretary-general/"
+permanent = true
+
+[[redirects]]
+from = "^/nyc-wells-fargo-dapl/?$"
+to = "/nyc-wells-fargo-and-the-dapl/"
+permanent = true
+
+[[redirects]]
+from = "^/peoples-state-union/?$"
+to = "/the-peoples-state-of-the-union/"
+permanent = true
+
+[[redirects]]
+from = "^/coverage-peoples-state-union/?$"
+to = "/coverage-from-the-peoples-state-of-the-union/"
+permanent = true
+
+[[redirects]]
+from = "^/buy-tickets-haudenosaunee-influence-womens-rights-movement-now-april-18-2018/?$"
+to = "/buy-tickets-haudenosaunee-influence-on-early-feminism/"
+permanent = true
+
+[[redirects]]
+from = "^/op-ed-dreamers-must-protected-indigenous-peoples-not/?$"
+to = "/op-ed-dreamers-must-be-protected-as-indigenous-peoples-were-not/"
+permanent = true
+
+[[redirects]]
+from = "^/urgent-action-request-to-unhchr-regional-office-for-central-america/?$"
+to = "/urgent-action-request-to-unohchr-regional-office-for-central-america/"
+permanent = true
+
+[[redirects]]
+from = "^/global-indigenous-peoples-outcome-document/?$"
+to = "/global-indigenous-peoples-outcome-document-2022/"
+permanent = true
+
+[[redirects]]
+from = "^/craft-fair-invitation/?$"
+to = "/2023-craft-fair-invitation/"
+permanent = true
+
+[[redirects]]
+from = "^/unpfii-side-event-christian-domination-the-genocide-of-turtle-island/?$"
+to = "/unpfii-side-event-christian-domination-and-the-genocide-of-turtle-island/"
+permanent = true
+
+[[redirects]]
+from = "^/continuing-christian-domination-a-response-to-the-vaticans-repudiation-of-the-doctrine-of-discover/?$"
+to = "/continuing-christian-domination-a-response-to-the-vaticans-repudiation-of-the-doctrine-of-discovery/"
+permanent = true
+
+[[redirects]]
+from = "^/global-indigenous-peoples-caucus-statement-for-unpfii22/?$"
+to = "/outcome-from-the-global-indigenous-peoples-caucus-statement-for-unpfii22-2023/"
+permanent = true
+
+[[redirects]]
+from = "^/restore-our-sacred-lake-5k-run-walk-saturday-september-16-2023/?$"
+to = "/restore-our-sacred-lake-5k-run-walk/"
+permanent = true
+
+[[redirects]]
+from = "^/honoring-tupac-enrique-acosta-event/?$"
+to = "/honoring-tupac-enrique-acosta/"
+permanent = true
+
+[[redirects]]
+from = "^/celebrating-historic-onondaga-land-return-event-fundraiser-for-land-care/?$"
+to = "/celebrating-historic-onondaga-land-return-event-and-fundraiser-for-land-care/"
+permanent = true
+
+[[redirects]]
+from = "^/return-land-on-onondaga-lake-to-the-onondaga-nation-your-letters/?$"
+to = "/return-land-on-onondaga-lake-to-the-onondaga-nation/"
+permanent = true
+
+[[redirects]]
+from = "^/onondaga-land-rights-our-common-future-the-quest-for-justice/?$"
+to = "/onondaga-land-rights-and-our-common-future/"
+permanent = true
+
+[[redirects]]
+from = "^/side-event-the-creators-game-peace-friendship-diplomacy/?$"
+to = "/side-event-the-creators-game-peace-friendship-and-diplomacy/"
+permanent = true
+
+[[redirects]]
+from = "^/aila-pride-2025/?$"
+to = "/join-us-this-saturday-july-12-for-pride-day-at-skanonh-great-law-of-peace-center/"
+permanent = true
+
+[[redirects]]
+from = "^/harvest-arts-crafts-market/?$"
+to = "/harvest-arts-and-crafts-market/"
+permanent = true
+
+[[redirects]]
+from = "^/giwc-statement-25th-unpfii/?$"
+to = "/announcing-the-2026-global-indigenous-womens-caucus-giwc-statement/"
+permanent = true
+
+[[redirects]]
+from = "^/gipc-statement-25th-unpfii/?$"
+to = "/announcing-the-2026-global-indigenous-peoples-caucus-gipc-statement/"
+permanent = true
+
+[[redirects]]
+from = "^/declaration-international-summit-doctrine-discovery-consequences-indigenous-peoples/?$"
+to = "/declaration-of-the-international-summit-on-the-doctrine-of-discovery-and-its-consequences-for-indigenous-peoples/"
+permanent = true
+
+[[redirects]]
+from = "^/annoucing-2026-haudenosaunee-wooden-stick-festival/?$"
+to = "/annoucing-the-11th-annual-haudenosaunee-wooden-stick-festival/"
+permanent = true
+
+[[redirects]]
+from = "^/pride-day-2026/?$"
+to = "/pride-day-at-skanonh-great-law-of-peace-center/"
+permanent = true
+
+[[redirects]]
+from = "^/aila-harvest-2026/?$"
+to = "/come-gather-for-the-aila-harvest-art-and-craft-market/"
+permanent = true
+
+[[redirects]]
+from = "^/skanonh-community-gathering/?$"
+to = "/a-community-gathering-for-indigenous-families-at-skanonh/"
+permanent = true
+
+[[redirects]]
+from = "^/winter-wellness/?$"
+to = "/traditional-ways-of-wellness-haudenosaunee-teachings-for-winter-health-and-well-being/"
+permanent = true
+
+[[redirects]]
+from = "^/listen-to-healing-the-sacred-podcast/?$"
+to = "/listen-to-healing-the-sacred-our-new-podcast-on-onondaga-lake/"
+permanent = true
+
+# Posts whose titles contained "/" used to build nested URLs.
+[[redirects]]
+from = "^/addressing-the-mmir/mmiwg-crisis/?$"
+to = "/addressing-the-mmir-mmiwg-crisis/"
+permanent = true
+
+[[redirects]]
+from = "^/iroquois-nationals-passport/visa-dispute/?$"
+to = "/iroquois-nationals-passport-visa-dispute/"
+permanent = true
+
+[[redirects]]
+from = "^/unpfii-event-land-is-languagelanguage-is-life-/-yolsentlalistli/?$"
+to = "/unpfii-event-land-is-languagelanguage-is-life-yolsentlalistli/"
+permanent = true
+
+# Truncated links Google picked up from other sites.
+[[redirects]]
+from = "^/issues/doctrine-$"
+to = "/issues/doctrine-of-discovery/"
+permanent = true
+
+[[redirects]]
+from = "^/issues/doctrine-of-discovery/;$"
+to = "/issues/doctrine-of-discovery/"
+permanent = true
+
+[[redirects]]
+from = "^/issues/rights-mother-$"
+to = "/issues/rights-mother-earth/"
+permanent = true
+
+[[redirects]]
+from = "^/annoucing-the-11th-$"
+to = "/annoucing-the-11th-annual-haudenosaunee-wooden-stick-festival/"
+permanent = true
+
+[[redirects]]
+from = "^/annoucing-the-11th-annual-$"
+to = "/annoucing-the-11th-annual-haudenosaunee-wooden-stick-festival/"
+permanent = true
+
+[[redirects]]
+from = "^/wondrous-fascinating-$"
+to = "/wondrous-fascinating-and-tasty-cicadas/"
+permanent = true
+
+[[redirects]]
+from = "^/announcing-the-2026-global-indigenous-womens-$"
+to = "/announcing-the-2026-global-indigenous-womens-caucus-giwc/"
+permanent = true
+
+[[redirects]]
+from = "^/restore-our-sacred-lake-5k-run-walk-saturday-september-17-2022/?$"
+to = "/restore-our-sacred-lake-5k-run-walk/"
+permanent = true
+
+# WordPress category and attachment pages.
+[[redirects]]
+from = "^/announcing-the-2025-global-indigenous-peoples-caucus-gipc-agenda/?$"
+to = "/announcing-the-2025-global-indigenous-peoples-caucus-gipc/"
+permanent = true
+
+[[redirects]]
+from = "^/category/united-nations/gipc/?$"
+to = "/category/gipc/"
+permanent = true
+
+[[redirects]]
+from = "^/category/united-nations/giwc/?$"
+to = "/category/giwc/"
+permanent = true
+
+[[redirects]]
+from = "^/category/united-nations/craft-fair/?$"
+to = "/category/craft-fair/"
+permanent = true
+
+[[redirects]]
+from = "^/2024-craft-fair/attachment/3/?$"
+to = "/2024-craft-fair/"
+permanent = true
+
+[[redirects]]
+from = "^/unpfii-side-event-extractive-industries-environmental-violence-and-trafficking-of-indigenous-women-and-girls/screenshot-2024-04-13-at-9-51-53-am/?$"
+to = "/unpfii-side-event-extractive-industries-environmental-violence-and-trafficking-of-indigenous-women-and-girls/"
+permanent = true
+
+[[redirects]]
+from = "^/ny-state-is-hiring/campaign_flyer_2024/?$"
+to = "/ny-state-is-hiring/"
+permanent = true
+
+[[redirects]]
+from = "^/trumps-dangerous-rhetoric-of-dehumanization/border-razor-wire-1080x675/?$"
+to = "/trumps-dangerous-rhetoric-of-dehumanization/"
+permanent = true
+
+[[redirects]]
+from = "^/2024-unpfii-relevant-documents/bernd-klutsch-ne2hv5auxfo-unsplash/?$"
+to = "/2024-unpfii-relevant-documents/"
+permanent = true
+
+[[redirects]]
+from = "^/honoring-tupac-enrique-acosta-event/tupac-enrique-acosta-event/?$"
+to = "/honoring-tupac-enrique-acosta/"
+permanent = true
+
+[[redirects]]
+from = "^/meeting-united-nations-secretary-general-ban-ki-moon/un-hero-image-chevron/?$"
+to = "/meeting-with-un-secretary-general/"
+permanent = true
+
+[[redirects]]
+from = "^/patagonia-window-02-min-2/?$"
+to = "/patagonia-storefront-in-support-of-onondaga-lake/"
+permanent = true
+
+# Old document URLs the /wp-content/uploads pattern rules in scripts/vercel-redirects.mjs cannot resolve.
+[[redirects]]
+from = "^/wp-content/uploads/2010/09/2010\\.09\\.20_tonya-frichner-stmt-re-us-report-for-upr1\\.pdf$"
+to = "/assets/documents/2010.09.20_Tonya-Frichner-Stmt-Re-US-Report-for-UPR1.pdf"
+permanent = true
+
+[[redirects]]
+from = "^/wp-content/uploads/2010/09/Holy-$"
+to = "/assets/documents/Holy-See.pdf"
+permanent = true
+
+[[redirects]]
+from = "^/wp-content/uploads/2010/09/HolySee\\.pdf$"
+to = "/assets/documents/Holy-See.pdf"
+permanent = true
+
+[[redirects]]
+from = "^/wp-content/uploads/2026/03/2026-GIWC-Poster-PR\\.pdf$"
+to = "/assets/documents/2026/03/2026-GIWC-Poster-PT.pdf"
+permanent = true
+
+[[redirects]]
+from = "^/assets/documents/2026/03/2026-GIWC-Poster-PR\\.pdf$"
+to = "/assets/documents/2026/03/2026-GIWC-Poster-PT.pdf"
+permanent = true
+
+[[redirects]]
+from = "^/assets/files/AILA-Brochure-Web-rev1\\.pdf$"
+to = "/assets/documents/AILA-Brochure-Web-rev1.pdf"
+permanent = true
+
+[[redirects]]
+from = "^/wp-content/uploads/2020/02/GIWC-2020-Poster\\.pdf$"
+to = "/assets/images/content/GIWC-2020-Poster.webp"
+permanent = true
+
+[[redirects]]
+from = "^/assets/documents/GIWC-2020-Poster\\.pdf$"
+to = "/assets/images/content/GIWC-2020-Poster.webp"
 permanent = true
 
 # BEGIN dedup-documents redirects (generated by scripts/dedup-documents.mjs)

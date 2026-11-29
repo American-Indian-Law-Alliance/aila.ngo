@@ -16,7 +16,7 @@ We are urging all Indigenous Peoples to be aware of your surroundings, let famil
 
 We will see an uptick in the profiling of our peoples. We must remain vigilant. Please report any type of profiling, harassment or detainment by sending an email to [aila.united.nations@gmail.com](mailto:aila.united.nations@gmail.com).
 
-[www.aila.ngo](http://aila.ngo)
+[www.aila.ngo](/)
 
 ###
 

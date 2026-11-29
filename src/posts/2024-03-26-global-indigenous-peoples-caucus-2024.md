@@ -13,7 +13,7 @@ tags:
 coverImage: "/assets/images/content/1.webp"
 ---
 
-[2024 Global Indigenous Peoples Caucus Statement](http://aila.ngo/2024-global-indigenous-peoples-caucus-statement/)
+[2024 Global Indigenous Peoples Caucus Statement](/2024-global-indigenous-peoples-caucus-statement/)
 
 ## Invitation
 
@@ -67,9 +67,9 @@ We ask that in preparation for the Global Indigenous People’s Caucus you do th
     
     15. Adoption of the report of the Permanent Forum on its twenty-third session.
 
-- [Review the 2023 Statement](http://aila.ngo/global-indigenous-peoples-caucus-statement-for-unpfii22/)
+- [Review the 2023 Statement](/global-indigenous-peoples-caucus-statement-for-unpfii22/)
 
-- [Review the 2022 statement](http://aila.ngo/global-indigenous-peoples-outcome-document/).
+- [Review the 2022 statement](/global-indigenous-peoples-outcome-document/).
 
 - [Review the 2019 GIPC Statement](/assets/documents/North-American-GIPC-Statement-2019.docx.pdf).
 
@@ -253,9 +253,9 @@ En préparation du Caucus global des Peuples Autochtones, nous vous demandons de
     
     15. Adoption du rapport de l’Instance permanente sur les travaux de sa vingt-troisième session.
 
-- [Lire la déclaration de 2023](http://aila.ngo/global-indigenous-peoples-caucus-statement-for-unpfii22/)
+- [Lire la déclaration de 2023](/global-indigenous-peoples-caucus-statement-for-unpfii22/)
 
-- [Lire la déclaration de 2022](http://aila.ngo/global-indigenous-peoples-outcome-document/).
+- [Lire la déclaration de 2022](/global-indigenous-peoples-outcome-document/).
 
 Le petit-déjeuner et le déjeuner seront offerts. Aucune inscription n’est nécessaire. Comme de coutume, tous les Peuples Autochtones sont les bienvenus. Au fur et à mesure que des informations logistiques seront disponibles, elles seront annoncées ici et à travers la liste du Caucus global des Peuples Autochtones. Pour toute question, merci d’envoyer un e-mail à **aila@aila.ngo**.
 
@@ -343,9 +343,9 @@ Merci à nos sponsors :
     
     15. Утверждение доклада Постоянного форума о работе его двадцать третьей сессии
 
-- [Ознакомьтесь с коллективным выступлением ГСКН за 2023 год](http://aila.ngo/global-indigenous-peoples-caucus-statement-for-unpfii22/)
+- [Ознакомьтесь с коллективным выступлением ГСКН за 2023 год](/global-indigenous-peoples-caucus-statement-for-unpfii22/)
 
-- [Ознакомьтесь с с коллективным выступлением ГСКН за 2022](http://aila.ngo/global-indigenous-peoples-outcome-document/) год.
+- [Ознакомьтесь с с коллективным выступлением ГСКН за 2022](/global-indigenous-peoples-outcome-document/) год.
 
 Завтрак и обед будут предоставлены; регистрация не требуется; как всегда, приглашаются все представители Коренных Народов.  По мере поступления дополнительной информации организационного характера она будет размещаться здесь и на сервере рассылки ГСКН. Просьба обращаться по всем вопросам по электронной почте **aila@aila.ngo**.
 

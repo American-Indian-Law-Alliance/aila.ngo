@@ -27,6 +27,18 @@ const block = new RegExp(
   'gm'
 );
 
+// WordPress URL families too broad for literal xmit rules. Vercel-only (xmit is
+// paused); appended after the xmit literals so any literal wins.
+export const patternRedirects = [
+  // 2026/03 uploads kept their year/month folder; everything older was flattened.
+  {source: '/wp-content/uploads/2026/03/:file', destination: '/assets/documents/2026/03/:file', permanent: true},
+  {source: '/wp-content/uploads/:y(\\d{4})/:m(\\d{2})/:file', destination: '/assets/documents/:file', permanent: true},
+  {source: '/page/:n(\\d+){/}?', destination: '/blog/', permanent: true},
+  {source: '/author/:path*', destination: '/blog/', permanent: true},
+  {source: '/tag/:tag/feed{/}?', destination: '/feed.xml', permanent: true},
+  {source: '/:slug/:kind(amp|embed|feed){/}?', destination: '/:slug/', permanent: true}
+];
+
 export function toSource(from) {
   const m = from.match(/^\^(\/.*?)(\/\?)?\$$/);
   if (!m) throw new Error(`Unsupported xmit redirect pattern: ${from}`);
@@ -50,7 +62,8 @@ export function redirectsFromXmit(toml) {
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const config = JSON.parse(fs.readFileSync(vercelJson, 'utf8'));
-  const next = JSON.stringify({...config, redirects: redirectsFromXmit(fs.readFileSync(xmitToml, 'utf8'))}, null, 2) + '\n';
+  const redirects = [...redirectsFromXmit(fs.readFileSync(xmitToml, 'utf8')), ...patternRedirects];
+  const next = JSON.stringify({...config, redirects}, null, 2) + '\n';
   if (process.argv.includes('--check')) {
     if (next !== fs.readFileSync(vercelJson, 'utf8')) {
       console.error('vercel.json redirects are out of date; run npm run vercel:redirects');

@@ -10,7 +10,7 @@ tags:
 coverImage: "/assets/images/content/Highline-College-Celebrate-Indigenous-Peoples-Day.webp"
 ---
 
-Statement by [Gaen hia uh, Betty Lyons](/staff-and-board/) (Onondaga Nation, Snipe Clan), President & Executive Director of the [American Indian Law Alliance](http://aila.ngo):
+Statement by [Gaen hia uh, Betty Lyons](/staff-and-board/) (Onondaga Nation, Snipe Clan), President & Executive Director of the [American Indian Law Alliance](/):
 
 “Governor Cuomo, in calling for adding the statue of Christopher Columbus to the State Register of Historic Places, and calling for its inclusion on the National Register, has once again demonstrated his unwillingness to listen to the legitimate concerns of more than 100,000 Indigenous peoples living within the borders of New York State, and many millions more living within the borders of the United States.
 

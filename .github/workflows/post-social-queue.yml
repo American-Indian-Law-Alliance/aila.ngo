@@ -2,9 +2,8 @@ name: Post Scheduled Social Updates
 
 on:
   schedule:
-    # 10:10 a.m. EST is 15:10 UTC. Scheduled runs can start late; the second run is a backstop.
-    - cron: "10 15 * * *"
-    - cron: "45 15 * * *"
+    # Hourly: each post's `at` decides when it goes out. GitHub can start scheduled runs hours late.
+    - cron: "17 * * * *"
   workflow_dispatch:
     inputs:
       dry_run:

@@ -3,19 +3,19 @@ title: "United Nations Programming"
 date: 2025-09-27
 ---
 
-The American Indian Law Alliance (AILA) is active at key international gatherings in New York, including the United Nations Permanent Forum on Indigenous Issues (UNPFII) and the Commission on the Status of Women (CSW), where it amplifies Haudenosaunee and broader Indigenous perspectives. AILA helps convene the [Global Indigenous Women’s Caucus (GIWC)](http://aila.ngo/category/united-nations/giwc/) and the [Global Indigenous Peoples Caucus (GIPC)](http://aila.ngo/category/united-nations/gipc/), providing platforms for Indigenous nations and communities to shape collective strategies and recommendations presented to UN bodies. During these sessions, AILA co-organizes side events on topics such as sovereignty, environmental justice, and Indigenous women’s leadership, and it sponsors the [annual Indigenous Peoples Craft Fair](http://aila.ngo/category/united-nations/craft-fair/), which uplifts traditional artists while educating the public and diplomats about Indigenous cultures and economies. These activities ensure that Indigenous peoples, particularly women and youth, have a visible and influential presence in shaping global policy frameworks on rights, development, and climate justice.
+The American Indian Law Alliance (AILA) is active at key international gatherings in New York, including the United Nations Permanent Forum on Indigenous Issues (UNPFII) and the Commission on the Status of Women (CSW), where it amplifies Haudenosaunee and broader Indigenous perspectives. AILA helps convene the [Global Indigenous Women’s Caucus (GIWC)](/category/united-nations/giwc/) and the [Global Indigenous Peoples Caucus (GIPC)](/category/united-nations/gipc/), providing platforms for Indigenous nations and communities to shape collective strategies and recommendations presented to UN bodies. During these sessions, AILA co-organizes side events on topics such as sovereignty, environmental justice, and Indigenous women’s leadership, and it sponsors the [annual Indigenous Peoples Craft Fair](/category/united-nations/craft-fair/), which uplifts traditional artists while educating the public and diplomats about Indigenous cultures and economies. These activities ensure that Indigenous peoples, particularly women and youth, have a visible and influential presence in shaping global policy frameworks on rights, development, and climate justice.
 
 ## Statements
 
-- [2025 Global Indigenous Peoples Caucus Statement](http://aila.ngo/global-indigenous-peoples-caucus-statement-2025/)
+- [2025 Global Indigenous Peoples Caucus Statement](/global-indigenous-peoples-caucus-statement-2025/)
 
 - 2025 Global Indigenous Womens' Caucus Statement
 
-- [2024 GIPC Statement](http://aila.ngo/2024-global-indigenous-peoples-caucus-statement/)
+- [2024 GIPC Statement](/2024-global-indigenous-peoples-caucus-statement/)
 
-- [2023 Statement](http://aila.ngo/global-indigenous-peoples-caucus-statement-for-unpfii22/)
+- [2023 Statement](/global-indigenous-peoples-caucus-statement-for-unpfii22/)
 
-- [2022 Statement](http://aila.ngo/global-indigenous-peoples-caucus-statement-for-unpfii22/)
+- [2022 Statement](/global-indigenous-peoples-caucus-statement-for-unpfii22/)
 
 - [2019 GIPC Statement](/assets/documents/North-American-GIPC-Statement-2019.docx.pdf)
 

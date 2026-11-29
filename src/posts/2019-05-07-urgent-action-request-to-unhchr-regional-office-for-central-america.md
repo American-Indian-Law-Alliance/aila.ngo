@@ -61,7 +61,7 @@ Sincerely yours,
 
  
 
-**Gae****ñ** **hia uh/Betty Lyons** Executive Director American Indian Law Alliance [www.aila.ngo](http://aila.ngo)
+**Gae****ñ** **hia uh/Betty Lyons** Executive Director American Indian Law Alliance [www.aila.ngo](/)
 
 ###
 

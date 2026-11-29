@@ -24,7 +24,7 @@ _Brackeen v. Haaland_ as it is written and supported by states like Texas threat
 - Write to your local paper to Support ICWA
 - Follow and repost @protectICWA on social media
 - Post about #ProtectICWA on social media
-- If you organizing around ICWA and would like us to boost your work on social media [email us](http://aila.ngo/contact-us/)
+- If you organizing around ICWA and would like us to boost your work on social media [email us](/contact-us/)
 
 ## Educate Yourself
 

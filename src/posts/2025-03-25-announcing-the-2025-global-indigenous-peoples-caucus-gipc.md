@@ -13,7 +13,7 @@ tags:
 coverImage: "/assets/images/content/1.webp"
 ---
 
-## [English](#en) |  [Español](#es) | [Français](#fr) | [Russian](http://aila.ngo/announcing-the-2025-global-indigenous-peoples-caucus-gipc/#ru)
+## [English](#en) |  [Español](#es) | [Français](#fr) | [Russian](/announcing-the-2025-global-indigenous-peoples-caucus-gipc/#ru)
 
 [![](/assets/images/content/2025-GIPC-POSTER-EN-768x1024.webp)](/assets/documents/2025-GIPC-POSTER-EN.pdf)
 
@@ -52,9 +52,9 @@ We ask that in preparation for the Global Indigenous People's Caucus you do the 
 
 ### Selected Previous Statements
 
-- [Review of the 2024 Statement](http://aila.ngo/2024-global-indigenous-peoples-caucus-statement/)
-- [Review of the 2023 Statement](http://aila.ngo/global-indigenous-peoples-caucus-statement-for-unpfii22/)
-- [Review of the 2022 Statement](http://aila.ngo/global-indigenous-peoples-outcome-document/)
+- [Review of the 2024 Statement](/2024-global-indigenous-peoples-caucus-statement/)
+- [Review of the 2023 Statement](/global-indigenous-peoples-caucus-statement-for-unpfii22/)
+- [Review of the 2022 Statement](/global-indigenous-peoples-outcome-document/)
 - [Review of the 2018 Statement](/assets/documents/GIPC-2018-statement.pdf)
 - [Review of the 2017 Statement](/assets/documents/2017-GIPC.pdf)
 - [Review of the 2016 Statement](/assets/documents/2016-GIWC.pdf)
@@ -122,7 +122,7 @@ Les rogamos que, con vistas a prepararse para el Caucus Global de Pueblos Indíg
 
 **Declaraciones previas**
 
-- [Consultar la declaración de 2024](http://aila.ngo/2024-global-indigenous-peoples-caucus-statement/)
+- [Consultar la declaración de 2024](/2024-global-indigenous-peoples-caucus-statement/)
 - [Consultar la declaración de 2023.](about:blank)
 - [Consultar la declaración de 2022.](about:blank)
 
@@ -197,8 +197,8 @@ En préparation du Caucus global des Peuples Autochtones, nous vous demandons de
 
 **Déclarations du Caucus global des années précédentes**
 
-- [Lire la déclaration de 2024](http://aila.ngo/2024-global-indigenous-peoples-caucus-statement/)
-- [Lire la déclaration de 2023](http://aila.ngo/global-indigenous-peoples-caucus-statement-for-unpfii22/)
+- [Lire la déclaration de 2024](/2024-global-indigenous-peoples-caucus-statement/)
+- [Lire la déclaration de 2023](/global-indigenous-peoples-caucus-statement-for-unpfii22/)
 - Lire la déclaration de 2022
 
 Le petit-déjeuner et le déjeuner seront offerts. Aucune inscription n’est nécessaire. Comme de coutume, tous les Peuples Autochtones sont les bienvenus. Au fur et à mesure que des informations logistiques seront disponibles, elles seront annoncées ici et à travers la liste du Caucus global des Peuples Autochtones. Pour toute question, merci d’envoyer un e-mail à **aila@aila.ngo**.
@@ -262,9 +262,9 @@ Merci à nos sponsors :
 
 **Предыдущие выступления**
 
-- [Ознакомьтесь с коллективным выступлением ГСКН за 2024 год](http://aila.ngo/2024-global-indigenous-peoples-caucus-statement/)
-- [Ознакомьтесь с коллективным выступлением ГСКН за 2023 год](http://aila.ngo/global-indigenous-peoples-caucus-statement-for-unpfii22/)
-- [Ознакомьтесь с коллективным выступлением ГСКН за 2022 год](http://aila.ngo/global-indigenous-peoples-outcome-document/)
+- [Ознакомьтесь с коллективным выступлением ГСКН за 2024 год](/2024-global-indigenous-peoples-caucus-statement/)
+- [Ознакомьтесь с коллективным выступлением ГСКН за 2023 год](/global-indigenous-peoples-caucus-statement-for-unpfii22/)
+- [Ознакомьтесь с коллективным выступлением ГСКН за 2022 год](/global-indigenous-peoples-outcome-document/)
 
 Breakfast and lunch will be provided; registration is not required; as always, all Indigenous Peoples are welcome to attend. As additional organizational information becomes available, it will be posted here and on the GSCN listserv. Please contact **aila@aila.ngo** with any questions .
 
