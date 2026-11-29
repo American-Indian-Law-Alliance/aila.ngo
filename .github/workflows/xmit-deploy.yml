@@ -1,8 +1,9 @@
 name: Deploy Eleventy to XMIT
 
 on:
-  push:
-    branches: ["main"]
+  # Paused while deploys go to Vercel; restore the push trigger to resume.
+  # push:
+  #   branches: ["main"]
   workflow_dispatch:
 
 concurrency:
