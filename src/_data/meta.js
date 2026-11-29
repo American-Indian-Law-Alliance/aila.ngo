@@ -17,6 +17,7 @@ export const author = {
   avatar: '/icon-512x512.png', // path to the author's avatar. In this case just using a favicon.
   email: 'aila@aila.ngo', // i.e. hola@lenesaile.com - email of the author
   website: 'https://www.aila.ngo', // i.e. https.://www.lenesaile.com - the personal site of the author
+  fediverse: '@aila@social.lol', // fediverse:creator meta tag (head.njk)
 };
 
 export const pathToSvgLogo = 'src/assets/images/org/logo/AILA-new-circle-logo2.webp'; // used for favicon generation
