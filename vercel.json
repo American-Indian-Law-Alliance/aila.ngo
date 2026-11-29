@@ -3,5 +3,1359 @@
   "framework": "eleventy",
   "installCommand": "npm ci",
   "buildCommand": "npm run build",
-  "outputDirectory": "dist"
+  "outputDirectory": "dist",
+  "headers": [
+    {
+      "source": "/assets/bundle/(.*)",
+      "headers": [
+        {
+          "key": "cache-control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/assets/fonts/(.*)",
+      "headers": [
+        {
+          "key": "cache-control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/assets/(images|og-images)/(.*)",
+      "headers": [
+        {
+          "key": "cache-control",
+          "value": "public, max-age=2592000, stale-while-revalidate=31536000"
+        }
+      ]
+    },
+    {
+      "source": "/assets/documents/(.*)",
+      "headers": [
+        {
+          "key": "cache-control",
+          "value": "public, max-age=2592000, stale-while-revalidate=31536000"
+        }
+      ]
+    },
+    {
+      "source": "/assets/(components|scripts)/(.*)",
+      "headers": [
+        {
+          "key": "cache-control",
+          "value": "public, max-age=86400, stale-while-revalidate=604800"
+        }
+      ]
+    },
+    {
+      "source": "/pagefind/(index|fragment)/(.*)",
+      "headers": [
+        {
+          "key": "cache-control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/pagefind/:file",
+      "headers": [
+        {
+          "key": "cache-control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/:path*/",
+      "headers": [
+        {
+          "key": "cache-control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/(.*)\\.html",
+      "headers": [
+        {
+          "key": "cache-control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/(.*)metadata\\.json",
+      "headers": [
+        {
+          "key": "content-type",
+          "value": "application/ld+json"
+        }
+      ]
+    },
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "content-security-policy",
+          "value": "upgrade-insecure-requests;"
+        },
+        {
+          "key": "x-content-type-options",
+          "value": "nosniff"
+        },
+        {
+          "key": "x-frame-options",
+          "value": "DENY"
+        },
+        {
+          "key": "referrer-policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "permissions-policy",
+          "value": "autoplay=(), camera=(), gyroscope=(), magnetometer=(), microphone=(), payment=(), publickey-credentials-get=()"
+        }
+      ]
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/sitemap_index.xml",
+      "destination": "/sitemap.xml",
+      "permanent": true
+    },
+    {
+      "source": "/page-sitemap.xml",
+      "destination": "/sitemap.xml",
+      "permanent": true
+    },
+    {
+      "source": "/post-sitemap.xml",
+      "destination": "/sitemap.xml",
+      "permanent": true
+    },
+    {
+      "source": "/category-sitemap.xml",
+      "destination": "/sitemap.xml",
+      "permanent": true
+    },
+    {
+      "source": "/post_tag-sitemap.xml",
+      "destination": "/sitemap.xml",
+      "permanent": true
+    },
+    {
+      "source": "/author-sitemap.xml",
+      "destination": "/sitemap.xml",
+      "permanent": true
+    },
+    {
+      "source": "/feed{/}?",
+      "destination": "/feed.xml",
+      "permanent": true
+    },
+    {
+      "source": "/category/news-events/festival{/}?",
+      "destination": "/category/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/harvest-arts-andamp;-crafts-market{/}?",
+      "destination": "/harvest-arts-and-crafts-market/",
+      "permanent": true
+    },
+    {
+      "source": "/news{/}?",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2010/09/DOD5.pdf",
+      "destination": "/assets/documents/Doctrine-of-Discovery-Booklet-rev3.1.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2010.09.20_Tonya-Frichner-Stmt-Re-US-Report-for-UPR.pdf",
+      "destination": "/assets/documents/2010.09.20_Tonya-Frichner-Stmt-Re-US-Report-for-UPR1.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2010/09/2010.09.20_Tonya-Frichner-Stmt-Re-US-Report-for-UPR.pdf",
+      "destination": "/assets/documents/2010.09.20_Tonya-Frichner-Stmt-Re-US-Report-for-UPR1.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2010/09/2010.09.20_Tonya-Frichner-Stmt-Re-US-Report-for-UPR1.pdf",
+      "destination": "/assets/documents/2010.09.20_Tonya-Frichner-Stmt-Re-US-Report-for-UPR1.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2010/09/7th-Gen-Fund-Obama-Support-DRIP-Press-Release.pdf",
+      "destination": "/assets/documents/7th-Gen-Fund-Obama-Support-DRIP-Press-Release.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2010/09/DOD.pdf",
+      "destination": "/assets/documents/DOD.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2010/09/DOD1.pdf",
+      "destination": "/assets/documents/DOD.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2010/09/DOD2.pdf",
+      "destination": "/assets/documents/DOD.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2010/09/DOD3.pdf",
+      "destination": "/assets/documents/DOD.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2010/09/DOD4.pdf",
+      "destination": "/assets/documents/DOD5.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2010/09/DOD5.pdf",
+      "destination": "/assets/documents/DOD5.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2010/09/Holy-See.pdf",
+      "destination": "/assets/documents/Holy-See.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2010/09/Hydrofracking-Intervention.pdf",
+      "destination": "/assets/documents/Hydrofracking-Intervention.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2010/09/Intervention-on-USA.pdf",
+      "destination": "/assets/documents/Intervention-on-USA.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2010/09/Oren-Lyons-Statement.pdf",
+      "destination": "/assets/documents/Oren-Lyons-Statement.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2010/09/Oren-Lyons-Testimonial-II-0-NYC-2010.pdf",
+      "destination": "/assets/documents/Oren-Lyons-Testimonial-II-0-NYC-20101.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2010/09/Oren-Lyons-Testimonial-II-0-NYC-20101.pdf",
+      "destination": "/assets/documents/Oren-Lyons-Testimonial-II-0-NYC-20101.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2010/09/Rice-USUN-PRESS-RELEASE.pdf",
+      "destination": "/assets/documents/Rice-USUN-PRESS-RELEASE.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2010/09/Statement-on-the-Preliminary-Study-on-the-Doctrine-of-Discovery.doc.pdf",
+      "destination": "/assets/documents/Statement-on-the-Preliminary-Study-on-the-Doctrine-of-Discovery.doc.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2010/09/Statement-on-the-Preliminary-Study-on-the-Doctrine-of-Discovery.pdf",
+      "destination": "/assets/documents/Statement-on-the-Preliminary-Study-on-the-Doctrine-of-Discovery.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2010/09/U.S.-Report-to-the-UN-UPR.pdf",
+      "destination": "/assets/documents/U.S.-Report-to-the-UN-UPR.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2010/09/U.S.-Report-to-the-UN-UPR1.pdf",
+      "destination": "/assets/documents/U.S.-Report-to-the-UN-UPR1.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2010/09/U.S.-Report-to-the-UN-UPR2.pdf",
+      "destination": "/assets/documents/U.S.-Report-to-the-UN-UPR1.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2010/09/USA-Statement-Support-for-IPs.pdf",
+      "destination": "/assets/documents/USA-Statement-Support-for-IPs.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2010/09/USUN-PRESS-RELEASE.pdf",
+      "destination": "/assets/documents/USUN-PRESS-RELEASE1.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2010/09/USUN-PRESS-RELEASE1.pdf",
+      "destination": "/assets/documents/USUN-PRESS-RELEASE1.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2014/02/AmIndLawAlliance2007.doc",
+      "destination": "/assets/documents/AmIndLawAlliance2007.doc",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2014/09/Haudenosaunee_Intervention_UNPFII_2014_Final_Oren_added_language.docx",
+      "destination": "/assets/documents/Haudenosaunee_Intervention_UNPFII_2014_Final_Oren_added_language.docx",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2014/09/Perm_Observer_Final_5.22.2014.docx",
+      "destination": "/assets/documents/Perm_Observer_Final_5.22.2014.docx",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2014/09/TI_final_UNPFII_2014.docx",
+      "destination": "/assets/documents/TI_final_UNPFII_2014.docx",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2015-GIWC2.pdf",
+      "destination": "/assets/documents/2015-GIWC1.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2015/07/14th_Session_Future_Work_Border_Crossing_AILA_Intervention_Final.pdf",
+      "destination": "/assets/documents/14th_Session_Future_Work_Border_Crossing_AILA_Intervention_Final.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2015/07/BettyLyonsVideo.mp4",
+      "destination": "/assets/documents/BettyLyonsVideo.mp4",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2015/07/EMRIP_Intervention_Final.docx",
+      "destination": "/assets/documents/EMRIP_Intervention_Final.docx",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2017-GIPC1.pdf",
+      "destination": "/assets/documents/2017-GIPC.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2017-GIPC3.pdf",
+      "destination": "/assets/documents/2017-GIPC2.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2018/02/AILA-Betty-Lyons-Expert-Group-Meeting-Statement-Jan-23-2018.pdf",
+      "destination": "/assets/documents/AILA-Betty-Lyons-Expert-Group-Meeting-Statement-Jan-23-2018.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2018/02/AILA-Brochure.pdf",
+      "destination": "/assets/documents/AILA-Brochure.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2018/02/EMRIP-Intervention-Final.pdf",
+      "destination": "/assets/documents/EMRIP-Intervention-Final.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2018/03/AmIndLawAlliance2007.pdf",
+      "destination": "/assets/documents/AmIndLawAlliance2007.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2018/03/EMRIP_Intervention_Final.pdf",
+      "destination": "/assets/documents/EMRIP_Intervention_Final.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2018/03/Haudenosaunee_Intervention_UNPFII_2014_Final_Oren_added_language.pdf",
+      "destination": "/assets/documents/Haudenosaunee_Intervention_UNPFII_2014_Final_Oren_added_language.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2018/03/Perm_Observer_Final_5.22.2014.pdf",
+      "destination": "/assets/documents/Perm_Observer_Final_5.22.2014.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2018/03/TI_final_UNPFII_2014.pdf",
+      "destination": "/assets/documents/TI_final_UNPFII_2014.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2019/03/Imposed_Borders.pdf",
+      "destination": "/assets/documents/Imposed_Borders.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2019/03/NukeRedPaper3-25-19.pdf",
+      "destination": "/assets/documents/NukeRedPaper3-25-19.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2019/04/springsocial2019-rev2.pdf",
+      "destination": "/assets/documents/springsocial2019-rev2.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2019/05/2019-AILA-OHCHR.pdf",
+      "destination": "/assets/documents/2019-AILA-OHCHR.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2020/06/mother-earth-pandemic-doctrine-discovery-2020.pdf",
+      "destination": "/assets/documents/mother-earth-pandemic-doctrine-discovery-2020.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2020/07/July_2_2020_Cuomos_resistance_on_Columbus_statues_offends_NYs_indigenous_community.pdf",
+      "destination": "/assets/documents/July_2_2020_Cuomos_resistance_on_Columbus_statues_offends_NYs_indigenous_community.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2021/04/Twentieth-Session-of-the-United-Nations-Permanent-Forum-on-Indigenous-Issues-UNPFII.pdf",
+      "destination": "/assets/documents/Twentieth-Session-of-the-United-Nations-Permanent-Forum-on-Indigenous-Issues-UNPFII.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2021/05/Centering-indigenous-voices.pdf",
+      "destination": "/assets/documents/Centering-indigenous-voices.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2022/05/Doctrine-of-Discovery-Booklet-rev3.1.pdf",
+      "destination": "/assets/documents/Doctrine-of-Discovery-Booklet-rev3.1.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2022/07/13.-EN_Global-Indigenous-Peoples-Caucus-Outcome-Document.pdf",
+      "destination": "/assets/documents/13.-EN_Global-Indigenous-Peoples-Caucus-Outcome-Document.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2022/07/13.-ES_Global-Indigenous-Peoples-Caucus-Outcome-Document.pdf",
+      "destination": "/assets/documents/13.-ES_Global-Indigenous-Peoples-Caucus-Outcome-Document.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2022/07/13.-FR_Global-Indigenous-Peoples-Caucus-Outcome-Document.pdf",
+      "destination": "/assets/documents/13.-FR_Global-Indigenous-Peoples-Caucus-Outcome-Document.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2022/07/13.-RU_Global-Indigenous-Peoples-Caucus-Outcome-Document.pdf",
+      "destination": "/assets/documents/13.-RU_Global-Indigenous-Peoples-Caucus-Outcome-Document.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2023/01/AILA-Brochure-Web-rev1.pdf",
+      "destination": "/assets/documents/AILA-Brochure-Web-rev1.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2023/02/ac29-tonatierra-climate-protection.pdf",
+      "destination": "/assets/documents/ac29-tonatierra-climate-protection.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2023/02/Value_Change_for_Survival.pdf",
+      "destination": "/assets/documents/Value_Change_for_Survival.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2023/03/combined-flyers-invitations-EN-ES-FR-RU.pdf",
+      "destination": "/assets/documents/combined-flyers-invitations-EN-ES-FR-RU.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2023/03/EN-01-GIWG.pdf",
+      "destination": "/assets/documents/EN-01-GIWG.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2023/03/EN-02-GIPC.pdf",
+      "destination": "/assets/documents/EN-02-GIPC.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2023/03/EN-03-craft-fair.pdf",
+      "destination": "/assets/documents/EN-03-craft-fair.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2023/03/ES-00-combined.pdf",
+      "destination": "/assets/documents/ES-00-combined.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2023/03/ES-01-GIWG.pdf",
+      "destination": "/assets/documents/ES-01-GIWG.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2023/03/ES-02-GIPC.pdf",
+      "destination": "/assets/documents/ES-02-GIPC.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2023/03/ES-03-craft-fair.pdf",
+      "destination": "/assets/documents/ES-03-craft-fair.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2023/03/FR-00-combined.pdf",
+      "destination": "/assets/documents/ES-00-combined.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2023/03/FR-01-GIPC.pdf",
+      "destination": "/assets/documents/FR-01-GIPC.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2023/03/FR-01-GIWG.pdf",
+      "destination": "/assets/documents/FR-01-GIWG.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2023/03/FR-03-craft-fair.pdf",
+      "destination": "/assets/documents/FR-03-craft-fair.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2023/03/RU-00-combined.pdf",
+      "destination": "/assets/documents/RU-00-combined.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2023/03/RU-01-GIWG.pdf",
+      "destination": "/assets/documents/RU-01-GIWG.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2023/03/RU-02-GIPC.pdf",
+      "destination": "/assets/documents/RU-02-GIPC.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2023/03/RU-03-craft-fair.pdf",
+      "destination": "/assets/documents/RU-03-craft-fair.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2023/04/Christian-Domination-Event.pdf",
+      "destination": "/assets/documents/Christian-Domination-Event.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2023/04/EN-00-combined.pdf",
+      "destination": "/assets/documents/EN-00-combined.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2023/04/GIPC-UNPFII22-EN.pdf",
+      "destination": "/assets/documents/GIPC-UNPFII22-EN.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2023/04/GIPC-UNPFII22-ES.pdf",
+      "destination": "/assets/documents/GIPC-UNPFII22-ES.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2023/04/GIPC-UNPFII22-FR.pdf",
+      "destination": "/assets/documents/GIPC-UNPFII22-FR.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2023/04/GIPC-UNPFII22-RU.pdf",
+      "destination": "/assets/documents/GIPC-UNPFII22-RU.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2024/03/2024-Craft-Fair-English.pdf",
+      "destination": "/assets/documents/2024-Craft-Fair-English.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2024/03/2024-Craft-Fair-French.pdf",
+      "destination": "/assets/documents/2024-Craft-Fair-French.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2024/03/2024-Craft-Fair-Russian.pdf",
+      "destination": "/assets/documents/2024-Craft-Fair-Russian.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2024/03/2024-Craft-Fair-Spanish.pdf",
+      "destination": "/assets/documents/2024-Craft-Fair-Spanish.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2024/03/2024-GIPC-Flyer-English.pdf",
+      "destination": "/assets/documents/2024-GIPC-Flyer-English.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2024/03/2024-GIPC-Flyer-French.pdf",
+      "destination": "/assets/documents/2024-GIPC-Flyer-French.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2024/03/2024-GIPC-Flyer-Russian.pdf",
+      "destination": "/assets/documents/2024-GIPC-Flyer-Russian.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2024/03/2024-GIPC-Flyer-Spanish.pdf",
+      "destination": "/assets/documents/2024-GIPC-Flyer-Spanish.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2024/03/2024-GIWC-English.pdf",
+      "destination": "/assets/documents/2024-GIWC-English.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2024/03/2024-GIWC-French.pdf",
+      "destination": "/assets/documents/2024-GIWC-French.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2024/03/2024-GIWC-Russian.pdf",
+      "destination": "/assets/documents/2024-GIWC-Russian.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2024/03/2024-GIWC-Spanish.pdf",
+      "destination": "/assets/documents/2024-GIWC-Spanish.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2024/03/GIPC-2024-Agenda_ES.pdf",
+      "destination": "/assets/documents/GIPC-2024-Agenda_ES.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2024/03/GIPC-2024-Agenda_FR.pdf",
+      "destination": "/assets/documents/GIPC-2024-Agenda_FR.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2024/03/GIPC-2024-Agenda_RU.pdf",
+      "destination": "/assets/documents/GIPC-2024-Agenda_RU.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2024/03/GIPC-2024-Agenda-English.pdf",
+      "destination": "/assets/documents/GIPC-2024-Agenda-English.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2024/03/GIWC-Agenda-2024_EN.pdf",
+      "destination": "/assets/documents/GIWC-Agenda-2024_EN.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2024/03/GIWC-Agenda-2024_ES.pdf",
+      "destination": "/assets/documents/GIWC-Agenda-2024_ES.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2024/03/GIWC-Agenda-2024_FR.pdf",
+      "destination": "/assets/documents/GIWC-Agenda-2024_FR.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2024/03/GIWC-Agenda-2024_RU.pdf",
+      "destination": "/assets/documents/GIWC-Agenda-2024_RU.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2024/03/GWIC-2024-FR.pdf",
+      "destination": "/assets/documents/GWIC-2024-FR.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2024/03/GWIC-2024-RU.pdf",
+      "destination": "/assets/documents/GWIC-2024-RU.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2024/03/OAS-Event.pdf",
+      "destination": "/assets/documents/OAS-Event.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2024/03/Smoke-Dance-Competition-Flyer.pdf",
+      "destination": "/assets/documents/Smoke-Dance-Competition-Flyer.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2024/04/2024-GIPC-EN.pdf",
+      "destination": "/assets/documents/2024-GIPC-EN.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2024/04/2024-hold-harmless-rev3.pdf",
+      "destination": "/assets/documents/2024-hold-harmless-rev3.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2024/04/Bibliography_UNPFII_2023_EN.pdf",
+      "destination": "/assets/documents/Bibliography_UNPFII_2023_EN.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2024/04/Bibliography_UNPFII_2024_EN.pdf",
+      "destination": "/assets/documents/Bibliography_UNPFII_2024_EN.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2024/04/Fact-Sheet-EMRIP.pdf",
+      "destination": "/assets/documents/Fact-Sheet-EMRIP.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2024/04/FACT-SHEET-ON-THE-PERMANENT-FORUM-ON-INDIGENOUS-ISSUE.pdf",
+      "destination": "/assets/documents/FACT-SHEET-ON-THE-PERMANENT-FORUM-ON-INDIGENOUS-ISSUE.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2024/04/GIWC-2017-Statement-final-.pdf",
+      "destination": "/assets/documents/GIWC-2017-Statement-final-.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2024/04/GIWC-Final-2024.pdf",
+      "destination": "/assets/documents/GIWC-Final-2024.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2024/04/Leaflet6-The-Permanent-Forum-on-Indigenous-Issues.pdf",
+      "destination": "/assets/documents/Leaflet6-The-Permanent-Forum-on-Indigenous-Issues.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2024/04/Nordic-Sami-Youth-Statement-2023.pdf",
+      "destination": "/assets/documents/Nordic-Sami-Youth-Statement-2023.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2024/04/North-American-GIPC-Statement-2019.docx.pdf",
+      "destination": "/assets/documents/North-American-GIPC-Statement-2019.docx.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2024/04/NOTE-FOR-INDIGENOUS-PEOPLES-EN.pdf",
+      "destination": "/assets/documents/NOTE-FOR-INDIGENOUS-PEOPLES-EN.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2024/04/Other-Events-As-of-9-April-2024.pdf",
+      "destination": "/assets/documents/Other-Events-As-of-9-April-2024.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2024/04/PDF-Comite-Global-de-Mujeres-Indigenas.pdf",
+      "destination": "/assets/documents/PDF-Comite-Global-de-Mujeres-Indigenas.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2024/04/References_UNPFII_2016_EN.pdf",
+      "destination": "/assets/documents/References_UNPFII_2016_EN.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2024/04/References_UNPFII_2017.pdf",
+      "destination": "/assets/documents/References_UNPFII_2017.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2024/04/tupac-enrique-acosta-event.pdf",
+      "destination": "/assets/documents/tupac-enrique-acosta-event.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2024/04/UNPFII_SIDE_EVENT_ENG_FINAL.pdf",
+      "destination": "/assets/documents/UNPFII_SIDE_EVENT_ENG_FINAL.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2024/04/UNPFII_SIDE_EVENT_ESP_FINAL.pdf",
+      "destination": "/assets/documents/UNPFII_SIDE_EVENT_ESP_FINAL.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2024/04/UNPFII-2024-Program-of-Work.pdf",
+      "destination": "/assets/documents/UNPFII-2024-Program-of-Work.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2024/04/UNPFII-2024-Provisional-Agenda.pdf",
+      "destination": "/assets/documents/UNPFII-2024-Provisional-Agenda.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2024/04/UNPFII-Intervention-training.pdf",
+      "destination": "/assets/documents/UNPFII-Intervention-training.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2024/04/UNPFII-Side-Events_UNHQ-2024-1.pdf",
+      "destination": "/assets/documents/UNPFII-Side-Events_UNHQ-2024-1.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2024/04/UNPFII-Side-Events_UNHQ-2024.pdf",
+      "destination": "/assets/documents/UNPFII-Side-Events_UNHQ-2024-1.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2024/04/UNPFII-Side-Events_UNHQ-2024.xlsx",
+      "destination": "/assets/documents/UNPFII-Side-Events_UNHQ-2024.xlsx",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2024/09/2024-wsf_rev5-web.pdf",
+      "destination": "/assets/documents/2024-wsf_rev5-web.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2025-GIWC-POSTER-EN-1.pdf",
+      "destination": "/assets/documents/2025-GIWC-POSTER-EN.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2025-GIWC-POSTER-ES-1.pdf",
+      "destination": "/assets/documents/2025-GIWC-POSTER-ES.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2025-GIWC-POSTER-FR-1.pdf",
+      "destination": "/assets/documents/2025-GIWC-POSTER-FR.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2025-GIWC-POSTER-RU-1.pdf",
+      "destination": "/assets/documents/2025-GIWC-POSTER-RU.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2025/01/AILA-2025-immigration-Statement.pdf",
+      "destination": "/assets/documents/AILA-2025-immigration-Statement.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2025/02/2025-OLRCF.pdf",
+      "destination": "/assets/documents/2025-OLRCF.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2025/03/2025-craft-fair-en.pdf",
+      "destination": "/assets/documents/2025-craft-fair-en.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2025/03/2025-craft-fair-es.pdf",
+      "destination": "/assets/documents/2025-craft-fair-es.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2025/03/2025-craft-fair-fr.pdf",
+      "destination": "/assets/documents/2025-craft-fair-fr.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2025/03/2025-craft-fair-ru.pdf",
+      "destination": "/assets/documents/2025-craft-fair-ru.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2025/03/2025-Craft-Poster-EN.pdf",
+      "destination": "/assets/documents/2025-Craft-Poster-EN.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2025/03/2025-Craft-Poster-ES.pdf",
+      "destination": "/assets/documents/2025-Craft-Poster-ES.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2025/03/2025-Craft-Poster-FR.pdf",
+      "destination": "/assets/documents/2025-Craft-Poster-FR.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2025/03/2025-Craft-Poster-RU.pdf",
+      "destination": "/assets/documents/2025-Craft-Poster-RU.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2025/03/2025-GIPC-AGENDA-EN.docx",
+      "destination": "/assets/documents/2025-GIPC-AGENDA-EN.docx",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2025/03/2025-GIPC-AGENDA-EN.pdf",
+      "destination": "/assets/documents/2025-GIPC-AGENDA-EN.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2025/03/2025-GIPC-Agenda-ES.docx",
+      "destination": "/assets/documents/2025-GIPC-Agenda-ES.docx",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2025/03/2025-GIPC-Agenda-ES.pdf",
+      "destination": "/assets/documents/2025-GIPC-Agenda-ES.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2025/03/2025-GIPC-AGENDA-FR.docx",
+      "destination": "/assets/documents/2025-GIPC-AGENDA-FR.docx",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2025/03/2025-GIPC-AGENDA-FR.pdf",
+      "destination": "/assets/documents/2025-GIPC-AGENDA-FR.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2025/03/2025-GIPC-Agenda-RU.docx",
+      "destination": "/assets/documents/2025-GIPC-Agenda-RU.docx",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2025/03/2025-GIPC-Agenda-RU.pdf",
+      "destination": "/assets/documents/2025-GIPC-Agenda-RU.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2025/03/2025-GIPC-Invitation-EN.docx",
+      "destination": "/assets/documents/2025-GIPC-Invitation-EN.docx",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2025/03/2025-GIPC-Invitation-EN.pdf",
+      "destination": "/assets/documents/2025-GIPC-Invitation-EN.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2025/03/2025-GIPC-invitation-ES.docx",
+      "destination": "/assets/documents/2025-GIPC-invitation-ES.docx",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2025/03/2025-GIPC-invitation-ES.pdf",
+      "destination": "/assets/documents/2025-GIPC-invitation-ES.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2025/03/2025-GIPC-Invitation-FR.docx",
+      "destination": "/assets/documents/2025-GIPC-Invitation-FR.docx",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2025/03/2025-GIPC-Invitation-FR.pdf",
+      "destination": "/assets/documents/2025-GIPC-Invitation-FR.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2025/03/2025-GIPC-Invitation-RU.docx",
+      "destination": "/assets/documents/2025-GIPC-Invitation-RU.docx",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2025/03/2025-GIPC-Invitation-RU.pdf",
+      "destination": "/assets/documents/2025-GIPC-Invitation-RU.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2025/03/2025-GIPC-POSTER-EN.pdf",
+      "destination": "/assets/documents/2025-GIPC-POSTER-EN.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2025/03/2025-GIPC-POSTER-ES.pdf",
+      "destination": "/assets/documents/2025-GIPC-POSTER-ES.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2025/03/2025-GIPC-POSTER-FR.pdf",
+      "destination": "/assets/documents/2025-GIPC-POSTER-FR.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2025/03/2025-GIPC-POSTER-RU.pdf",
+      "destination": "/assets/documents/2025-GIPC-POSTER-RU.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2025/03/2025-GIWC-Agenda-EN.pdf",
+      "destination": "/assets/documents/2025-GIWC-Agenda-EN.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2025/03/2025-GIWC-AGENDA-ES.pdf",
+      "destination": "/assets/documents/2025-GIWC-AGENDA-ES.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2025/03/2025-GIWC-AGENDA-FR.pdf",
+      "destination": "/assets/documents/2025-GIWC-AGENDA-FR.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2025/03/2025-GIWC-Agenda-RU.pdf",
+      "destination": "/assets/documents/2025-GIWC-Agenda-RU.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2025/03/2025-GIWC-Invitation-EN.pdf",
+      "destination": "/assets/documents/2025-GIWC-Invitation-EN.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2025/03/2025-GIWC-invitation-ES.pdf",
+      "destination": "/assets/documents/2025-GIWC-invitation-ES.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2025/03/2025-GIWC-invitation-RU.pdf",
+      "destination": "/assets/documents/2025-GIWC-invitation-RU.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2025/03/2025-GIWC-Invitations-FR.pdf",
+      "destination": "/assets/documents/2025-GIWC-Invitations-FR.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2025/03/2025-GIWC-POSTER-EN-1.pdf",
+      "destination": "/assets/documents/2025-GIWC-POSTER-EN.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2025/03/2025-GIWC-POSTER-EN.pdf",
+      "destination": "/assets/documents/2025-GIWC-POSTER-EN.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2025/03/2025-GIWC-POSTER-ES-1.pdf",
+      "destination": "/assets/documents/2025-GIWC-POSTER-ES.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2025/03/2025-GIWC-POSTER-ES.pdf",
+      "destination": "/assets/documents/2025-GIWC-POSTER-ES.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2025/03/2025-GIWC-POSTER-FR-1.pdf",
+      "destination": "/assets/documents/2025-GIWC-POSTER-FR.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2025/03/2025-GIWC-POSTER-FR.pdf",
+      "destination": "/assets/documents/2025-GIWC-POSTER-FR.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2025/03/2025-GIWC-POSTER-RU-1.pdf",
+      "destination": "/assets/documents/2025-GIWC-POSTER-RU.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2025/03/2025-GIWC-POSTER-RU.pdf",
+      "destination": "/assets/documents/2025-GIWC-POSTER-RU.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2025/04/2006-Tupac-PF18Acosta100418_.pdf",
+      "destination": "/assets/documents/2006-Tupac-PF18Acosta100418_.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2025/04/2013-AILA-joint.pdf",
+      "destination": "/assets/documents/2013-AILA-joint.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2025/04/2013-GIWC.pdf",
+      "destination": "/assets/documents/2013-GIWC.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2025/04/2013-NAIPC.pdf",
+      "destination": "/assets/documents/2013-NAIPC.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2025/04/2014-GIWC.pdf",
+      "destination": "/assets/documents/2014-GIWC.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2025/04/2014-joint-statement-AILA.pdf",
+      "destination": "/assets/documents/2014-joint-statement-AILA.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2025/04/2014-Oren-Lyons-UNPFII.pdf",
+      "destination": "/assets/documents/2014-Oren-Lyons-UNPFII.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2025/04/2015-GIWC.pdf",
+      "destination": "/assets/documents/2015-GIWC.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2025/04/2015-GIWC1.pdf",
+      "destination": "/assets/documents/2015-GIWC1.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2025/04/2015-GIWC2.pdf",
+      "destination": "/assets/documents/2015-GIWC1.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2025/04/2015-giwc3.pdf",
+      "destination": "/assets/documents/2015-giwc3.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2025/04/2015-NAIPC.pdf",
+      "destination": "/assets/documents/2015-NAIPC.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2025/04/2016-AILA.pdf",
+      "destination": "/assets/documents/2016-AILA.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2025/04/2016-GIWC.pdf",
+      "destination": "/assets/documents/2016-GIWC.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2025/04/2017-GIPC.pdf",
+      "destination": "/assets/documents/2017-GIPC.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2025/04/2017-GIPC1.pdf",
+      "destination": "/assets/documents/2017-GIPC.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2025/04/2017-GIPC2.pdf",
+      "destination": "/assets/documents/2017-GIPC2.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2025/04/2017-GIPC3.pdf",
+      "destination": "/assets/documents/2017-GIPC2.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2025/04/2017-GIWC.pdf",
+      "destination": "/assets/documents/2017-GIWC.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2025/04/2017-Oren-Lyons-UN-Address-UNPFII.pdf",
+      "destination": "/assets/documents/2017-Oren-Lyons-UN-Address-UNPFII.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2025/04/2019-oren-lyons-haudenosaunee-un-statement.pdf",
+      "destination": "/assets/documents/2019-oren-lyons-haudenosaunee-un-statement.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2025/04/2019-tupac.pdf",
+      "destination": "/assets/documents/2019-tupac.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2025/04/20a.-GIWC-2025-Intervention-Item-4_ES.pdf",
+      "destination": "/assets/documents/20a.-GIWC-2025-Intervention-Item-4_ES.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2025/04/20b.-GIWC-2025-Intervention-Item-4_FR.pdf",
+      "destination": "/assets/documents/20b.-GIWC-2025-Intervention-Item-4_FR.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2025/04/20c.-GIWC-2025-Intervention-Item-4_RU.pdf",
+      "destination": "/assets/documents/20c.-GIWC-2025-Intervention-Item-4_RU.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2025/04/20d.-GIWC-2025-Intervention-Item-4_EN.pdf",
+      "destination": "/assets/documents/20d.-GIWC-2025-Intervention-Item-4_EN.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2025/04/GIPC-2018-statement-1.pdf",
+      "destination": "/assets/documents/GIPC-2018-statement.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2025/04/GIPC-2018-statement.pdf",
+      "destination": "/assets/documents/GIPC-2018-statement.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2025/04/GIPC-2018.pdf",
+      "destination": "/assets/documents/GIPC-2018-statement.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2025/04/Haudenosaunee-Nationals-Event.pdf",
+      "destination": "/assets/documents/Haudenosaunee-Nationals-Event.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2025/04/Memories-For-The-Future-Flyer-1.pdf",
+      "destination": "/assets/documents/Memories-For-The-Future-Flyer-1.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2025/04/North-American-GIPC-Statement-2019.pdf",
+      "destination": "/assets/documents/North-American-GIPC-Statement-2019.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2025/04/PF13guadalupe015.pdf",
+      "destination": "/assets/documents/PF13guadalupe015.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2025/04/PF14Tonya421.pdf",
+      "destination": "/assets/documents/PF14Tonya421.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2025/04/PF15Todadaho002.pdf",
+      "destination": "/assets/documents/PF15Todadaho002.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2025/04/PF17GIPC42704.pdf",
+      "destination": "/assets/documents/2017-GIPC2.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2025/04/PF19YOUTHGLOBALCAUCUS110424.pdf",
+      "destination": "/assets/documents/PF19YOUTHGLOBALCAUCUS110424.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2025/05/21a.-GIPC-2025-Statement_ES.pdf",
+      "destination": "/assets/documents/21a.-GIPC-2025-Statement_ES.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2025/05/21b.-GIPC-2025-Statement_FR.pdf",
+      "destination": "/assets/documents/21b.-GIPC-2025-Statement_FR.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2025/05/21d.-GIPC-2025-Statement_EN.pdf",
+      "destination": "/assets/documents/21d.-GIPC-2025-Statement_EN.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2025/05/21с.-GIPC-2025-Statement_RU.pdf",
+      "destination": "/assets/documents/21с.-GIPC-2025-Statement_RU.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2025/09/2025-Wooden-Stick-Festival-Program-web.pdf",
+      "destination": "/assets/documents/2025-Wooden-Stick-Festival-Program-web.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/2025/11/National-Native-American-Nov-24-web.pdf",
+      "destination": "/assets/documents/National-Native-American-Nov-24-web.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/DOD1.pdf",
+      "destination": "/assets/documents/DOD.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/DOD2.pdf",
+      "destination": "/assets/documents/DOD.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/DOD3.pdf",
+      "destination": "/assets/documents/DOD.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/DOD4.pdf",
+      "destination": "/assets/documents/DOD5.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/FR-00-combined.pdf",
+      "destination": "/assets/documents/ES-00-combined.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/GIPC-2018-statement-1.pdf",
+      "destination": "/assets/documents/GIPC-2018-statement.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/GIPC-2018.pdf",
+      "destination": "/assets/documents/GIPC-2018-statement.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/Oren-Lyons-Testimonial-II-0-NYC-2010.pdf",
+      "destination": "/assets/documents/Oren-Lyons-Testimonial-II-0-NYC-20101.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/PF17GIPC42704.pdf",
+      "destination": "/assets/documents/2017-GIPC2.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/U.S.-Report-to-the-UN-UPR2.pdf",
+      "destination": "/assets/documents/U.S.-Report-to-the-UN-UPR1.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/UNPFII-Side-Events_UNHQ-2024.pdf",
+      "destination": "/assets/documents/UNPFII-Side-Events_UNHQ-2024-1.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/documents/USUN-PRESS-RELEASE.pdf",
+      "destination": "/assets/documents/USUN-PRESS-RELEASE1.pdf",
+      "permanent": true
+    }
+  ]
 }

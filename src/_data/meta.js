@@ -1,4 +1,8 @@
-export const url = process.env.URL || 'http://localhost:8080';
+// Canonical host is www: Vercel 308-redirects the apex to it, and Search Console
+// rejects sitemap/feed URLs on any other host.
+export const url =
+  process.env.URL ||
+  (process.env.ELEVENTY_ENV === 'production' ? 'https://www.aila.ngo' : 'http://localhost:8080');
 // Extract domain from `url`
 export const domain = new URL(url).hostname;
 export const siteName = 'American Indian Law Alliance';

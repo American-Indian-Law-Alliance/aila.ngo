@@ -101,6 +101,42 @@ name = "permissions-policy"
 value = "autoplay=(), camera=(), gyroscope=(), magnetometer=(), microphone=(), payment=(), publickey-credentials-get=()"
 on = "^/"
 
+# Retired WordPress (Yoast) sitemaps and feed still listed in Search Console.
+[[redirects]]
+from = "^/sitemap_index\\.xml$"
+to = "/sitemap.xml"
+permanent = true
+
+[[redirects]]
+from = "^/page-sitemap\\.xml$"
+to = "/sitemap.xml"
+permanent = true
+
+[[redirects]]
+from = "^/post-sitemap\\.xml$"
+to = "/sitemap.xml"
+permanent = true
+
+[[redirects]]
+from = "^/category-sitemap\\.xml$"
+to = "/sitemap.xml"
+permanent = true
+
+[[redirects]]
+from = "^/post_tag-sitemap\\.xml$"
+to = "/sitemap.xml"
+permanent = true
+
+[[redirects]]
+from = "^/author-sitemap\\.xml$"
+to = "/sitemap.xml"
+permanent = true
+
+[[redirects]]
+from = "^/feed/?$"
+to = "/feed.xml"
+permanent = true
+
 [[redirects]]
 from = "^/category/news-events/festival/?$"
 to = "/category/festival/"

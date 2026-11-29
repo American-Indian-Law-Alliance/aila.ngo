@@ -1,0 +1,13 @@
+---
+permalink: /twtxt.txt
+eleventyExcludeFromCollections: true
+excludeFromSitemap: true
+---
+# nick = aila
+# url = {{ permalink | htmlBaseUrl(meta.url) }}
+# avatar = {{ meta.author.avatar | htmlBaseUrl(meta.url) }}
+# description = {{ meta.blog.description | safe }}
+#
+{% for post in collections.posts -%}
+{{ post.date | dateToRfc3339 }}	{{ post.data.title | replace("\n", " ") | safe }} {{ post.url | absoluteUrl(meta.url) }}
+{% endfor -%}

@@ -24,7 +24,8 @@
     "pagefind": "pagefind --site dist",
     "perf": "cross-env ELEVENTY_ENV=production OPENGRAPHGEN=false DEBUG=Eleventy:*Benchmark* eleventy",
     "perf:file": "npm run perf > perf-output.txt 2>&1",
-    "docs:dedup": "node ./scripts/dedup-documents.mjs",
+    "docs:dedup": "node ./scripts/dedup-documents.mjs && node ./scripts/vercel-redirects.mjs",
+    "vercel:redirects": "node ./scripts/vercel-redirects.mjs",
     "docs:check": "node ./scripts/dedup-documents.mjs --check",
     "test": "node --test tests/*.test.js"
   },
