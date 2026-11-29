@@ -10,18 +10,8 @@
   "datePublished": {{ post_jsonld_date_published | dump | safe }},
   "dateModified": {{ post_jsonld_date_modified | dump | safe }},
   "image": {{ post_jsonld_image | dump | safe }},
-  "author": {
-    "@type": "Organization",
-    "@id": "https://aila.ngo/#organization",
-    "name": {{ meta.author.name | dump | safe }},
-    "url": "https://aila.ngo/"
-  },
-  "publisher": {
-    "@type": "Organization",
-    "@id": "https://aila.ngo/#organization",
-    "name": {{ meta.siteName | dump | safe }},
-    "url": "https://aila.ngo/"
-  },
+  "author": { "@id": "https://aila.ngo/#organization" },
+  "publisher": { "@id": "https://aila.ngo/#organization" },
   "isPartOf": {
     "@type": "Blog",
     "@id": {{ (meta.url ~ "/blog/") | dump | safe }},

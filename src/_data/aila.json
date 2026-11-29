@@ -8,6 +8,8 @@
     "description": "The American Indian Law Alliance (AILA) is an Indigenous, non-profit, non-partisan organization that works with Indigenous nations, communities, and organizations in our struggle for sovereignty, human rights, and social justice for our peoples.",
     "disambiguatingDescription": "An NGO in consultative status with the United Nations Economic & Social Council (ECOSOC)",
     "url": "https://aila.ngo/",
+    "mainEntityOfPage": "https://aila.ngo/about/",
+    "taxID": "13-3755285",
     "logo": {
       "@type": "ImageObject",
       "@id": "https://aila.ngo/#logo",
@@ -66,6 +68,10 @@
       "@type": "Person",
       "@id": "https://aila.ngo/#founder",
       "name": "Tonya Gonnella Frichner",
+      "honorificSuffix": "Esq.",
+      "birthDate": "1947",
+      "deathDate": "2015",
+      "mainEntityOfPage": "https://aila.ngo/about/our-history/in-memoriam-tonya-gonnella-frichner/",
       "description": "Onondaga Nation, Snipe Clan. Founded the American Indian Law Alliance in 1989.",
       "sameAs": "https://en.wikipedia.org/wiki/Tonya_Gonnella_Frichner"
     },
@@ -86,6 +92,7 @@
       { "@id": "https://aila.ngo/staff-and-board/#melissa-rank" },
       { "@id": "https://podcast.lakeback.org/bios/tina-thomas/#person" }
     ],
+    "subOrganization": { "@id": "https://lakeback.org/#project" },
     "member": [
       {
         "@type": "OrganizationRole",
@@ -157,7 +164,7 @@
       "jobTitle": "President & Executive Director",
       "description": "Citizen of the Onondaga Nation, Snipe Clan. President and Executive Director of the American Indian Law Alliance, a delegate of the Onondaga Nation to the UN Permanent Forum on Indigenous Issues since its first session in 2001, and a member of the Haudenosaunee External Relations Committee.",
       "image": "https://aila.ngo/assets/images/content/Betty-Lyons-2020-scaled.webp",
-      "url": "https://aila.ngo/staff-and-board/",
+      "url": "https://podcast.lakeback.org/bios/betty-lyons-hill/",
       "worksFor": { "@id": "https://aila.ngo/#organization" },
       "alumniOf": [
         { "@type": "CollegeOrUniversity", "name": "Cazenovia College" },
@@ -186,7 +193,7 @@
       "jobTitle": "Operations Manager & International Research Associate",
       "description": "Scholar of religion, media, and law, involved with the American Indian Law Alliance since 2016. Ph.D. in religion, Syracuse University.",
       "image": "https://aila.ngo/assets/images/content/AdamDJBrett-scaled-e1705700661150.webp",
-      "url": "https://aila.ngo/staff-and-board/",
+      "url": "https://podcast.lakeback.org/bios/adam-dj-brett/",
       "sameAs": ["https://adamdjbrett.com", "https://www.linkedin.com/in/adamdjbrett/"],
       "worksFor": { "@id": "https://aila.ngo/#organization" },
       "alumniOf": { "@type": "CollegeOrUniversity", "name": "Syracuse University" }
@@ -199,7 +206,7 @@
       "jobTitle": "Program Coordinator and Caseworker",
       "description": "Onondaga descent, Snipe Clan. Program Coordinator and Caseworker at the American Indian Law Alliance, after more than 20 years working for the Onondaga Nation.",
       "image": "https://aila.ngo/assets/images/content/Patty-Gabriel.webp",
-      "url": "https://aila.ngo/staff-and-board/",
+      "url": "https://podcast.lakeback.org/bios/patricia-nolan-vogt/",
       "worksFor": { "@id": "https://aila.ngo/#organization" },
       "alumniOf": { "@type": "CollegeOrUniversity", "name": "Onondaga Community College" }
     },
@@ -223,7 +230,7 @@
       "jobTitle": "Consultant",
       "description": "Onondaga Nation, Eel Clan. Cultural educator and traditional Haudenosaunee foods caterer, formerly an Education Associate at the Skä•noñh Great Law of Peace Center.",
       "image": "https://aila.ngo/assets/images/content/tina-thomas-central-current.webp",
-      "url": "https://aila.ngo/staff-and-board/",
+      "url": "https://podcast.lakeback.org/bios/tina-thomas/",
       "worksFor": { "@id": "https://aila.ngo/#organization" }
     },
     {
@@ -236,7 +243,16 @@
       "image": "https://aila.ngo/assets/images/content/oren.webp",
       "url": "https://aila.ngo/staff-and-board/",
       "sameAs": "https://en.wikipedia.org/wiki/Oren_Lyons",
-      "memberOf": { "@id": "https://aila.ngo/#organization" }
+      "memberOf": { "@id": "https://aila.ngo/#organization" },
+      "alumniOf": { "@type": "CollegeOrUniversity", "name": "Syracuse University" },
+      "award": [
+        "Honorary Doctor of Law, Syracuse University",
+        "United Nations NGO World Peace Prize",
+        "Ellis Island Congressional Medal of Honor",
+        "Rosa Parks and George Arent Award",
+        "Friends of the Children Award (Sweden)",
+        "Green Cross International Environmental Icon Award (2019)"
+      ]
     },
     {
       "@type": "Person",
@@ -256,7 +272,7 @@
       "jobTitle": "Secretary, Board of Directors",
       "description": "Onondaga Nation, Eel Clan. Lacrosse player, coach, and administrator, and guitarist with The Ripcords.",
       "image": "https://aila.ngo/assets/images/content/rex-lyons.webp",
-      "url": "https://aila.ngo/staff-and-board/",
+      "url": "https://podcast.lakeback.org/bios/rex-lyons/",
       "memberOf": { "@id": "https://aila.ngo/#organization" }
     },
     {
@@ -303,9 +319,20 @@
     "alternativeHeadline": "Restoring Onondaga Lake through Story, Ceremony, and Public Scholarship",
     "description": "Healing the Sacred is an eleven-episode limited series from the American Indian Law Alliance on restoring Onondaga Lake through story, ceremony, and public scholarship.",
     "url": "https://podcast.lakeback.org/",
+    "image": {
+      "@type": "ImageObject",
+      "url": "https://podcast.lakeback.org/assets/images/template/cover-3000.jpg",
+      "contentUrl": "https://podcast.lakeback.org/assets/images/template/cover-3000.jpg",
+      "width": 3000,
+      "height": 3000
+    },
+    "identifier": { "@type": "PropertyValue", "propertyID": "podcast:guid", "value": "9b5206e1-7ddf-5780-a901-bfaad18d7e3b" },
     "webFeed": "https://feeds.buzzsprout.com/2667694.rss",
     "inLanguage": "en",
     "publisher": { "@id": "https://aila.ngo/#organization" },
-    "creator": { "@id": "https://aila.ngo/#organization" }
+    "creator": { "@id": "https://aila.ngo/#organization" },
+    "copyrightHolder": { "@id": "https://aila.ngo/#organization" },
+    "license": "https://creativecommons.org/licenses/by/4.0/deed.en",
+    "isAccessibleForFree": true
   }
 }

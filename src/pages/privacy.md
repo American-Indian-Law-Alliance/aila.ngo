@@ -189,7 +189,7 @@ If there are any questions regarding this privacy policy, you may contact us usi
 
 www.ailanyc.org & alia.ngo
 
-P.O. Box 336 DeWitt, New York 13214-9211 USA
+305 Vine Street, Suite #3, Liverpool, NY 13088 USA
 
 AILAUnitedNations@gmail.com
 

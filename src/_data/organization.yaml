@@ -1,8 +1,4 @@
 email: aila@aila.ngo
-address: |-
-  American Indian Law Alliance
-  P.O. Box 336
-  DeWitt, New York 13214-9211 USA
 # `header: true` also shows the icon in the header nav; the footer shows them all.
 platforms:
   - name: instagram
@@ -22,12 +18,3 @@ platforms:
     url: https://www.youtube.com/@aila-ngo
   - name: mastodon
     url: https://social.lol/@aila
-# AILA's other sites. With `platforms`, these are AILA's sameAs in the JSON-LD (schemas/Organization.njk).
-sites:
-  - https://aila.social/
-  - https://lakeback.org/
-  - https://podcast.lakeback.org/
-  - https://www.youtube.com/playlist?list=PLE98CAQgldhg
-  - https://doctrineofdiscovery.org/
-  - https://podcast.doctrineofdiscovery.org/
-  - https://www.sullivanclinton.com/

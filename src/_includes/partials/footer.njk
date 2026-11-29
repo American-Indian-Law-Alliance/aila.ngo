@@ -45,4 +45,18 @@
       </nav>
     </div>
   </div>
+  {%- set hcOrg = aila.organization %}
+  <div hidden class="h-card">
+    <a class="p-name u-url u-uid" href="{{ hcOrg.url }}">{{ hcOrg.name }}</a>
+    <data class="u-logo" value="{{ hcOrg.logo.url }}"></data>
+    <a class="u-email" href="mailto:{{ hcOrg.email }}">{{ hcOrg.email }}</a>
+    <p class="p-note">{{ hcOrg.description }}</p>
+    <p class="p-adr h-adr">
+      <span class="p-street-address">{{ hcOrg.address.streetAddress }}</span>,
+      <span class="p-locality">{{ hcOrg.address.addressLocality }}</span>,
+      <span class="p-region">{{ hcOrg.address.addressRegion }}</span>
+      <span class="p-postal-code">{{ hcOrg.address.postalCode }}</span>
+      <span class="p-country-name">{{ hcOrg.address.addressCountry }}</span>
+    </p>
+  </div>
 </footer>

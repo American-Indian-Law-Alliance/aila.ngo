@@ -17,7 +17,9 @@ permalink: 'blog/{% if pagination.pageNumber >=1 %}page/{{ pagination.pageNumber
   </header>
 
 
-<section class="region | flow">
+<section class="region | flow h-feed">
+  <span hidden class="p-name">{{ title }}</span>
+  <a hidden class="p-author h-card" href="https://aila.ngo/">American Indian Law Alliance</a>
   <hr>
     <custom-masonry layout="thirds">
   		{% asyncEach item in pagination.items %}

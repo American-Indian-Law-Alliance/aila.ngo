@@ -3,9 +3,9 @@ layout: base
 schema: BlogPosting
 ---
 
-<div class="region" style="--region-space-top: var(--space-xl-2xl)">
+<div class="region h-entry" style="--region-space-top: var(--space-xl-2xl)">
   <div class="wrapper flow prose">
-    <h1>{{ title }}</h1>
+    <h1 class="p-name">{{ title }}</h1>
 
     {% if coverImage or image %}
       <!-- image -->
@@ -41,7 +41,7 @@ schema: BlogPosting
         {% endif %}
     </p>
 
-    {{ content | safe }}
+    <div class="e-content flow">{{ content | safe }}</div>
 
 <hr />
  {% include "partials/share.njk" %}
@@ -55,17 +55,9 @@ schema: BlogPosting
   </div>
 </div>
 
-  <!--  h-card infos: https://indieweb.org/authorship -->
-  <div hidden class="h-entry">
-    <a class="u-url" href="{{ page.url | url | absoluteUrl(meta.url) }}">{{ title }}</a>
-    <a class="p-name u-url" rel="author" href="{{ meta.url }}">{{ meta.author.name }}</a>
-    <img
-      eleventy:ignore
-      class="u-author h-card"
-      src="{{ meta.author.avatar | url | absoluteUrl(meta.url) }}"
-      alt="{{ meta.author.name }}"
-    />
-  </div>
+  <!--  h-entry permalink and author: https://indieweb.org/authorship -->
+  <a hidden class="u-url" href="{{ page.url | absoluteUrl(meta.url) }}"></a>
+  <p hidden class="p-author h-card"><a class="p-name u-url" href="{{ aila.organization.url }}">{{ aila.organization.name }}</a><data class="u-photo" value="{{ aila.organization.logo.url }}"></data></p>
 </div>
 
 {%- css "local" -%}

@@ -2,6 +2,7 @@
 title: "Staff and Board"
 date: 2018-03-08
 permalink: /staff-and-board/index.html
+schema: AboutPage
 ---
 
 ## Staff

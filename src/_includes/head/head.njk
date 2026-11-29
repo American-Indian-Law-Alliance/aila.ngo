@@ -102,9 +102,8 @@
 <link rel="describedby" type="application/ld+json" profile="https://schema.org/" href="/metadata.json" />
 {% endif %}
 
-<!-- AILA's profiles and sites (_data/organization.yaml), the same list as the JSON-LD sameAs -->
-{% for u in organization.sites %}<link rel="me" href="{{ u }}" />
-{% endfor %}{% for p in organization.platforms %}<link rel="me" href="{{ p.url }}" />
+<!-- AILA's profiles and sites: the JSON-LD sameAs list in _data/aila.json -->
+{% for u in aila.organization.sameAs %}<link rel="me" href="{{ u }}" />
 {% endfor %}
 
 {% if meta.author.fediverse %}
@@ -166,19 +165,24 @@
 <link rel="apple-touch-icon" sizes="180x180" href="{{ '/apple-touch-icon.png' | url }}" />
 <link rel="manifest" href="{{ '/site.webmanifest' | url }}" />
 
-{# Zotero / Highwire / PRISM — makes posts harvestable as Blog Post type #}
-{% if isPost %}
-<meta property="zotero:itemType" content="blogPost" />
-<meta property="dc:title" content="{{ title | escape }}" />
-<meta property="dc:creator" content="{{ meta.author.name | escape }}" />
-{% if date %}<meta property="dc:date" content="{{ date | formatDate('YYYY-MM-DD') }}" />{% endif %}
-<meta property="dc:language" content="{{ meta.lang }}" />
-<meta property="dc:identifier" content="{{ meta.url }}{{ page.url }}" />
+{# Dublin Core (DC-HTML) and Zotero / Highwire / PRISM: blogPost on posts, webpage elsewhere #}
+<link rel="schema.DC" href="http://purl.org/dc/elements/1.1/" />
+<link rel="schema.DCTERMS" href="http://purl.org/dc/terms/" />
+<meta name="DC.title" content="{{ (title or meta.siteName) | escape }}" />
+<meta name="DC.creator" content="{{ meta.author.name | escape }}" />
+<meta name="DC.publisher" content="{{ aila.organization.name | escape }}" />
+<meta name="DC.identifier" content="{{ meta.url }}{{ page.url }}" />
+<meta name="DC.language" content="{{ meta.lang }}" />
+<meta name="DC.type" content="Text" />
+<meta name="DC.format" content="text/html" />
+{% if date %}<meta name="DCTERMS.issued" content="{{ date | formatDate('YYYY-MM-DD') }}" />{% endif %}
+<meta property="zotero:itemType" content="{{ 'blogPost' if isPost else 'webpage' }}" />
+<meta name="prism.publicationName" content="AILA" />
 <meta name="citation_author" content="{{ meta.author.name | escape }}" />
 {% if date %}<meta name="citation_publication_date" content="{{ date | formatDate('YYYY-MM-DD') }}" />{% endif %}
 <meta name="citation_public_url" content="{{ meta.url }}{{ page.url }}" />
 <meta name="citation_language" content="{{ meta.lang }}" />
+{% if isPost %}
 {% if doi %}<meta name="citation_doi" content="{{ doi | escape }}" />{% endif %}
 <meta name="prism.genre" content="blogentry" />
-<meta name="prism.publicationName" content="AILA" />
 {% endif %}

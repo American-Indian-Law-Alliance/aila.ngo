@@ -7,7 +7,7 @@ date: 2010-09-24
 
 [aila@aila.ngo](mailto:aila@aila.ngo)
 
-[305 Vine StreetSuite 3Liverpool, NY 13088USA](https://www.google.com/maps/search/305+Vine Street,Suite 3,+Liverpool,+NY,+13088+USA "Open address in Google Maps")
+[305 Vine Street, Suite #3, Liverpool, NY 13088, USA](https://www.google.com/maps/search/305+Vine+Street,+Suite+3,+Liverpool,+NY,+13088+USA "Open address in Google Maps")
 
 [Invite Us to Speak](http://aila.ngo/request-a-speaker/)
 

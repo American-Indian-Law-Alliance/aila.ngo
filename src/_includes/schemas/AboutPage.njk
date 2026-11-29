@@ -1,0 +1,18 @@
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AboutPage",
+    "@id": {{ (meta.url ~ page.url ~ "#webpage") | dump | safe }},
+    "url": {{ (meta.url ~ page.url) | dump | safe }},
+    "name": {{ title | dump | safe }},
+    "inLanguage": {{ meta.lang | dump | safe }},
+    "isPartOf": { "@id": {{ (meta.url ~ "/#website") | dump | safe }} },
+    "about": { "@id": "https://aila.ngo/#organization" },
+    "mainEntity": {
+      "@type": "ItemList",
+      "itemListElement": [{% for p in aila.people %}
+        { "@type": "ListItem", "position": {{ loop.index }}, "item": { "@id": {{ p["@id"] | dump | safe }} } }{% if not loop.last %},{% endif %}{% endfor %}
+      ]
+    }
+  }
+</script>
