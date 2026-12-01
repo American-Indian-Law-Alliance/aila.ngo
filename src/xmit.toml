@@ -103,6 +103,11 @@ on = "^/"
 
 # Retired WordPress (Yoast) sitemaps and feed still listed in Search Console.
 [[redirects]]
+from = "^/services/landback-lakeback/?$"
+to = "/programs/lakeback/"
+permanent = true
+
+[[redirects]]
 from = "^/sitemap_index\\.xml$"
 to = "/sitemap.xml"
 permanent = true

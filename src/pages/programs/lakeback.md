@@ -13,4 +13,13 @@ The American Indian Law Alliance (AILA) seeks to raise awareness of the need for
 
 Onondaga Lake is not only the birthplace of the Haudenosaunee Confederacy but also a sacred relative whose waters have been poisoned by centuries of industrial exploitation. The American Indian Law Alliance calls on our neighbors, allies, and leaders to honor treaty obligations, support the full return of Maple Bay, and join us in the proper restoration of the lake. Together, through education, advocacy, and cultural renewal, we can ensure that Onondaga Lake is healed and protected for the next seven generations.
 
-[Learn more about the Lakeback Campaign](https://lakeback.org/)
+## Healing the Sacred: the podcast
+
+*Healing the Sacred: Restoring Onondaga Lake through Story, Ceremony, and Public Scholarship* is AILA’s eleven-episode podcast. Listeners hear about the history of the lake, its significance to the Haudenosaunee Confederacy, the consequences of its pollution, and the work of restoring it. A companion curriculum guide brings the series into the classroom.
+
+<iframe src="https://www.buzzsprout.com/2667694?client_source=large_player&amp;iframe=true" width="100%" height="375" frameborder="0" scrolling="no" loading="lazy" title="Healing the Sacred podcast player"></iframe>
+
+<div class="cluster">
+  <a class="button" data-button-variant="primary" href="https://lakeback.org">Visit lakeback.org</a>
+  <a class="button" data-button-variant="secondary" href="https://podcast.lakeback.org/">Listen to the podcast</a>
+</div>

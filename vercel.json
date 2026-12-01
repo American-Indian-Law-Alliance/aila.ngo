@@ -172,6 +172,11 @@
   ],
   "redirects": [
     {
+      "source": "/services/landback-lakeback/:path*",
+      "destination": "/programs/lakeback/",
+      "permanent": true
+    },
+    {
       "source": "/sitemap_index.xml",
       "destination": "/sitemap.xml",
       "permanent": true
