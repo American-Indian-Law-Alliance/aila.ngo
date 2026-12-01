@@ -19,6 +19,8 @@ jobs:
     env:
       XMIT_PRIMARY_SITE: aila.ngo
       XMIT_PARALLEL_SITE: aila.ong
+      # Canonical host; www.aila.ngo is served by the aila.ngo xmit site.
+      SITE_URL: https://www.aila.ngo
     steps:
       - name: Checkout
         uses: actions/checkout@v7
@@ -45,7 +47,7 @@ jobs:
       - name: Build Eleventy site
         run: npm run build
         env:
-          URL: https://${{ env.XMIT_PRIMARY_SITE }}
+          URL: ${{ env.SITE_URL }}
 
       - name: Verify build output
         run: |
@@ -53,7 +55,7 @@ jobs:
             echo "::error::dist is missing required xmit deployment files"
             exit 1
           fi
-          grep -q "https://$XMIT_PRIMARY_SITE/" dist/index.html || {
+          grep -q "$SITE_URL/" dist/index.html || {
             echo "::error::Production URL is missing from dist/index.html"
             exit 1
           }
