@@ -1,4 +1,7 @@
 {
+  "git": {
+    "deploymentEnabled": false
+  },
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": "eleventy",
   "installCommand": "npm ci",
