@@ -1,4 +1,5 @@
-// Posts due entries from social/*/posts.json to Bluesky and social.lol.
+// Posts due entries from social/*/posts.json to Bluesky, social.lol, and AILA's omg.lol services.
+// The omg.lol services use the post's `wordwrap`, `statuslog`, `somepics`, or `weblog` text, else `mastodon`.
 // State lives in social/posted.json so each network posts each entry once.
 import { readFile, writeFile, readdir } from "node:fs/promises";
 import path from "node:path";
@@ -9,7 +10,8 @@ const MAX_LATE_HOURS = 18; // a missed day is skipped rather than double-posted 
 const DRY_RUN = process.env.SOCIAL_DRY_RUN === "true";
 const NOW = new Date(process.env.SOCIAL_NOW || Date.now());
 
-const { ATP_IDENTIFIER, ATP_APP_PASSWORD, MASTODON_INSTANCE = "https://social.lol", MASTODON_TOKEN } = process.env;
+const { ATP_IDENTIFIER, ATP_APP_PASSWORD, MASTODON_INSTANCE = "https://social.lol", MASTODON_TOKEN, AILA_WORDWRAP_API, OMG_API_KEY } = process.env;
+const OMG = "https://api.omg.lol/address/aila";
 
 const state = JSON.parse(await readFile(STATE_FILE, "utf8").catch(() => "{}"));
 
@@ -117,11 +119,52 @@ async function postMastodon(p) {
 	return status.url;
 }
 
+// omg.lol wraps results in `response`.
+async function omg(url, key, body, what) {
+	const res = await fetch(url, { method: "POST", headers: { Authorization: `Bearer ${key}` }, body });
+	return (await json(res, what)).response;
+}
+
+async function postWordwrap(p) {
+	// mastodon: false stops Wordwrap cross-posting a duplicate to social.lol.
+	const body = JSON.stringify({ text: p.wordwrap ?? p.mastodon, published: true, mastodon: false });
+	return (await omg("https://wordwrap.lol/_/api/address/aila/entries", AILA_WORDWRAP_API, body, "Wordwrap post")).entry.url;
+}
+
+async function postStatuslog(p) {
+	const body = JSON.stringify({ emoji: p.emoji ?? "🦅", content: p.statuslog ?? p.mastodon, skip_mastodon_post: true });
+	return (await omg(`${OMG}/statuses/`, OMG_API_KEY, body, "status.lol post")).url;
+}
+
+// Returns one image URL per image, which the weblog entry embeds.
+async function postSomePics(p) {
+	const urls = [];
+	for (const img of p.images) {
+		const body = JSON.stringify({ pic: (await readFile(img.path)).toString("base64"), description: p.somepics ?? p.mastodon, alt_text: img.alt });
+		urls.push((await omg(`${OMG}/pics/upload`, OMG_API_KEY, body, "some.pics upload")).url);
+	}
+	return urls;
+}
+
+async function postWeblog(p, done) {
+	// Escape leading # so a line of hashtags isn't rendered as a heading.
+	const text = (p.weblog ?? p.mastodon).replace(/^#/gm, "\\#");
+	const pics = (done.somepics ?? []).map((url, i) => `![${p.images[i].alt}](${url})`);
+	const source = [`Date: ${p.at.replace("T", " ")}`, `# ${p.title}`, text, ...pics].join("\n\n");
+	const { entry } = await omg(`${OMG}/weblog/entry/${p.key.replace("/", "-")}`, OMG_API_KEY, source, "weblog.lol post");
+	return `https://aila.weblog.lol${entry.location}`;
+}
+
 const networks = {};
 if (ATP_IDENTIFIER && ATP_APP_PASSWORD) networks.bluesky = postBluesky;
 else console.log("::warning::No Bluesky credentials; skipping Bluesky.");
 if (MASTODON_TOKEN) networks.mastodon = postMastodon;
 else console.log("::warning::No social.lol token; skipping social.lol.");
+if (AILA_WORDWRAP_API) networks.wordwrap = postWordwrap;
+else console.log("::warning::No Wordwrap key; skipping Wordwrap.");
+// somepics runs before weblog so the entry can embed the uploaded images.
+if (OMG_API_KEY) Object.assign(networks, { statuslog: postStatuslog, somepics: postSomePics, weblog: postWeblog });
+else console.log("::warning::No omg.lol key; skipping status.lol, some.pics, and weblog.lol.");
 let failed = 0;
 console.log(`${DRY_RUN ? "DRY RUN: " : ""}${due.length} due entr${due.length === 1 ? "y" : "ies"} at ${NOW.toISOString()}.`);
 
@@ -130,11 +173,11 @@ for (const p of due) {
 	for (const [net, post] of Object.entries(networks)) {
 		if (state[p.key][net]) continue;
 		if (DRY_RUN) {
-			console.log(`Would post ${p.key} to ${net} with ${p.images.length} image(s):\n${p[net]}\n${net === "bluesky" && p.blueskyReply ? `Reply: ${p.blueskyReply}\n` : ""}`);
+			console.log(`Would post ${p.key} to ${net} with ${p.images.length} image(s):\n${p[net] ?? p.mastodon}\n${net === "bluesky" && p.blueskyReply ? `Reply: ${p.blueskyReply}\n` : ""}`);
 			continue;
 		}
 		try {
-			state[p.key][net] = await post(p);
+			state[p.key][net] = await post(p, state[p.key]);
 			console.log(`Posted ${p.key} to ${net}: ${state[p.key][net]}`);
 			await writeFile(STATE_FILE, `${JSON.stringify(state, null, 2)}\n`);
 		} catch (error) {

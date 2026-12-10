@@ -41,6 +41,8 @@ jobs:
           ATP_APP_PASSWORD: ${{ secrets.BSKY_SOCIAL_POSTING }}
           MASTODON_INSTANCE: https://social.lol
           MASTODON_TOKEN: ${{ secrets.AILA_SOCIAL_LOL_POSTING_ACCESS_TOKEN }}
+          AILA_WORDWRAP_API: ${{ secrets.AILA_WORDWRAP_API }}
+          OMG_API_KEY: ${{ secrets.OMG_API_KEY }}
         run: node scripts/post-social-queue.mjs
 
       - name: Commit posted state if changed
