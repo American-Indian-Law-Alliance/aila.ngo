@@ -3,6 +3,10 @@ name: Deploy Eleventy to XMIT
 on:
   push:
     branches: ["main"]
+    paths-ignore:
+      - 'social/**'
+      - '.github/workflows/vercel-deploy.yml'
+      - 'vercel.json'
   workflow_dispatch:
 
 concurrency:
@@ -42,7 +46,14 @@ jobs:
           restore-keys: eleventy-images-${{ runner.os }}-
 
       - name: Install dependencies
-        run: npm ci --no-audit --no-fund
+        run: npm ci --prefer-offline --no-audit --no-fund
+
+      - name: Restore minified HTML cache
+        uses: actions/cache@v6
+        with:
+          path: .cache/html-minify.json
+          key: html-minify-${{ runner.os }}-${{ hashFiles('src/_config/plugins/html-config.js', 'package-lock.json') }}-${{ github.sha }}
+          restore-keys: html-minify-${{ runner.os }}-${{ hashFiles('src/_config/plugins/html-config.js', 'package-lock.json') }}-
 
       - name: Build Eleventy site
         run: npm run build
@@ -64,28 +75,38 @@ jobs:
         env:
           XMIT_KEY: ${{ secrets.XMIT_KEY }}
         run: |
+          set -o pipefail
           if [ -z "$XMIT_KEY" ]; then
             echo "::error::XMIT_KEY secret is not set"
             exit 1
           fi
-          for site in "$XMIT_PRIMARY_SITE" "$XMIT_PARALLEL_SITE"; do
-            deployed=false
+          deploy_site() {
+            local site="$1" attempt
             echo "Deploying dist to $site on xmit team 389"
             for attempt in 1 2 3; do
               # xmit has no upload timeout; a stalled chunk otherwise hangs until the job is killed
-              if timeout --kill-after=10s 4m ./node_modules/.bin/xmit "$site@389" dist; then
+              if timeout --kill-after=10s 4m ./node_modules/.bin/xmit "$site@389" dist 2>&1 | sed -u "s/^/[$site] /"; then
                 echo "$site deploy succeeded on attempt $attempt"
-                deployed=true
-                break
+                return 0
               fi
               echo "::warning::$site deploy attempt $attempt failed"
-              sleep $((attempt * 15))
+              if [ "$attempt" -lt 3 ]; then
+                sleep $((attempt * 15))
+              fi
             done
-            if [ "$deployed" != true ]; then
-              echo "::error::$site deploy failed after 3 attempts"
-              exit 1
-            fi
-          done
+            echo "::error::$site deploy failed after 3 attempts"
+            return 1
+          }
+
+          deploy_site "$XMIT_PRIMARY_SITE" &
+          primary_pid=$!
+          deploy_site "$XMIT_PARALLEL_SITE" &
+          parallel_pid=$!
+
+          status=0
+          wait "$primary_pid" || status=1
+          wait "$parallel_pid" || status=1
+          exit "$status"
 
       - name: Post-deploy summary
         run: |
