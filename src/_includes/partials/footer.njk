@@ -48,6 +48,8 @@
   {%- set hcOrg = aila.organization %}
   <div hidden class="h-card">
     <a class="p-name u-url u-uid" href="{{ hcOrg.url }}">{{ hcOrg.name }}</a>
+    <a class="u-url u-uid" href="{{ hcOrg.url | replace('://www.', '://') }}" hidden></a>
+    <img class="u-photo" src="{{ hcOrg.logo.url }}" alt="" hidden>
     <data class="u-logo" value="{{ hcOrg.logo.url }}"></data>
     <a class="u-email" href="mailto:{{ hcOrg.email }}">{{ hcOrg.email }}</a>
     <p class="p-note">{{ hcOrg.description }}</p>
