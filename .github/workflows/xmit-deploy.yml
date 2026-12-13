@@ -21,9 +21,12 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 35
     env:
-      XMIT_PRIMARY_SITE: aila.ngo
+      # xmit redirects www to the bare name for any site deployed under the bare
+      # name, so the site is deployed as www and the bare name only redirects.
+      XMIT_PRIMARY_SITE: www.aila.ngo
+      XMIT_REDIRECT_SITE: aila.ngo
       XMIT_PARALLEL_SITE: aila.ong
-      # Canonical host; www.aila.ngo is served by the aila.ngo xmit site.
+      # Canonical host.
       SITE_URL: https://www.aila.ngo
     steps:
       - name: Checkout
@@ -81,11 +84,11 @@ jobs:
             exit 1
           fi
           deploy_site() {
-            local site="$1" attempt
-            echo "Deploying dist to $site on xmit team 389"
+            local site="$1" dir="${2:-dist}" attempt
+            echo "Deploying $dir to $site on xmit team 389"
             for attempt in 1 2 3; do
               # xmit has no upload timeout; a stalled chunk otherwise hangs until the job is killed
-              if timeout --kill-after=10s 4m ./node_modules/.bin/xmit "$site@389" dist 2>&1 | sed -u "s/^/[$site] /"; then
+              if timeout --kill-after=10s 4m ./node_modules/.bin/xmit "$site@389" "$dir" 2>&1 | sed -u "s/^/[$site] /"; then
                 echo "$site deploy succeeded on attempt $attempt"
                 return 0
               fi
@@ -106,7 +109,22 @@ jobs:
           status=0
           wait "$primary_pid" || status=1
           wait "$parallel_pid" || status=1
-          exit "$status"
+          [ "$status" -eq 0 ] || exit 1
+
+          # Turn the bare name into a redirect only once www serves the site
+          # itself; otherwise the two hosts would redirect to each other.
+          for attempt in 1 2 3; do
+            code=$(curl -s -o /dev/null -m 20 -w '%{http_code}' "$SITE_URL/") || true
+            [ "$code" = 200 ] && break
+            sleep 10
+          done
+          if [ "$code" != 200 ]; then
+            echo "::error::$SITE_URL/ returned $code; left $XMIT_REDIRECT_SITE untouched"
+            exit 1
+          fi
+          mkdir redirect-site
+          printf '[[redirects]]\nfrom = "^/(.*)$"\nto = "%s/$1"\npermanent = true\n' "$SITE_URL" > redirect-site/xmit.toml
+          deploy_site "$XMIT_REDIRECT_SITE" redirect-site
 
       - name: Post-deploy summary
         run: |
