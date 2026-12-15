@@ -116,7 +116,7 @@
       "headers": [
         {
           "key": "link",
-          "value": "<https://www.aila.ngo/assets/documents/DOD5.pdf>; rel=\"canonical\""
+          "value": "<https://aila.ngo/assets/documents/DOD5.pdf>; rel=\"canonical\""
         }
       ]
     },
@@ -125,7 +125,7 @@
       "headers": [
         {
           "key": "link",
-          "value": "<https://www.aila.ngo/assets/documents/U.S.-Report-to-the-UN-UPR.pdf>; rel=\"canonical\""
+          "value": "<https://aila.ngo/assets/documents/U.S.-Report-to-the-UN-UPR.pdf>; rel=\"canonical\""
         }
       ]
     },
@@ -134,7 +134,7 @@
       "headers": [
         {
           "key": "link",
-          "value": "<https://www.aila.ngo/assets/documents/North-American-GIPC-Statement-2019.docx.pdf>; rel=\"canonical\""
+          "value": "<https://aila.ngo/assets/documents/North-American-GIPC-Statement-2019.docx.pdf>; rel=\"canonical\""
         }
       ]
     },
@@ -143,7 +143,7 @@
       "headers": [
         {
           "key": "link",
-          "value": "<https://www.aila.ngo/assets/documents/EMRIP-Intervention-Final.pdf>; rel=\"canonical\""
+          "value": "<https://aila.ngo/assets/documents/EMRIP-Intervention-Final.pdf>; rel=\"canonical\""
         }
       ]
     },

@@ -21,13 +21,13 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 35
     env:
-      # xmit redirects www to the bare name for any site deployed under the bare
-      # name, so the site is deployed as www and the bare name only redirects.
-      XMIT_PRIMARY_SITE: www.aila.ngo
-      XMIT_REDIRECT_SITE: aila.ngo
+      # The site is deployed on the bare name and mirrored on aila.ong.
+      # www.aila.ngo is its own xmit site that only redirects to the bare name.
+      XMIT_PRIMARY_SITE: aila.ngo
+      XMIT_REDIRECT_SITE: www.aila.ngo
       XMIT_PARALLEL_SITE: aila.ong
       # Canonical host.
-      SITE_URL: https://www.aila.ngo
+      SITE_URL: https://aila.ngo
     steps:
       - name: Checkout
         uses: actions/checkout@v7
@@ -111,7 +111,7 @@ jobs:
           wait "$parallel_pid" || status=1
           [ "$status" -eq 0 ] || exit 1
 
-          # Turn the bare name into a redirect only once www serves the site
+          # Turn www into a redirect only once the bare name serves the site
           # itself; otherwise the two hosts would redirect to each other.
           for attempt in 1 2 3; do
             code=$(curl -s -o /dev/null -m 20 -w '%{http_code}' "$SITE_URL/") || true
